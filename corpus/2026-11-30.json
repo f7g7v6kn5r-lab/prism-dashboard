@@ -1,0 +1,216 @@
+{
+  "date": "2026-11-30",
+  "executive_summary": "Novaspace analysis found governments invested approximately $71.8 billion globally in space defence and security activities in 2025, with the United States, China, Russia, Japan and France accounting for approximately 90 percent of that total; separately, The Washington Post, citing four people familiar with operations, reported that Iranian forces used SpaceX Starlink terminals to coordinate attacks after US-Israeli strikes damaged Irans conventional communications. The read is that commercial connectivity is now a contested military asset rather than neutral plumbing, which should pull sovereign secure-communications programmes forward inside that $71.8 billion, and I am wrong if buyers treat the Iran reporting as an isolated case and keep leaning on commercial capacity. Watch the status of Starlink service inside Iran, unlicensed there but reportedly still active and reportedly addressed in a classified US Central Command report presented to Defence Secretary Pete Hegseth, with no date given for any disclosure: enforced restriction would support commercial operators keeping defence trust, while continued unlicensed availability strengthens the case for state-owned constellations.",
+  "market_sentiment": "BULLISH",
+  "geopolitical_risk": "HIGH",
+  "opportunity_of_the_day": "France launched a counter-drone pact with its defence industry running to the end of summer 2027, while Autonomous UK warned the MoD budget for new uncrewed systems is set to fall to 160 million pounds in 2029-30; what this means is buy French counter-drone exposure unless the UK plan is revised.",
+  "risk_of_the_day": "Hackers breached the US Air Forces Cloud One platform, which hosts Cloud-Based Command and Control collating North American air defence radar data and munitions tracking across more than 200 locations, and the Air Force did not comment on scope; the implication is that confirmation of data loss would hit defence IT names within days.",
+  "outlook": {
+    "space": {
+      "signal": "Watch whether Starlink service inside Iran, where it is not licensed, is restricted following the reported unauthorised use by Iranian forces, with no date given for any further disclosure.",
+      "watch": "Starlink service status inside Iran",
+      "bull": "Demonstrated control over unlicensed use keeps commercial constellations inside defence procurement and supports operators competing for the approximately $71.8 billion in government space defence spending.",
+      "bear": "Continued unlicensed availability hardens the case for sovereign military satellite communications in the five states that account for approximately 90 percent of that spending, at the expense of commercial providers."
+    },
+    "defence": {
+      "signal": "Watch for any US Air Force statement on the operational status of Cloud One and the scope of data accessed, which the Air Force has so far not commented on and for which no date has been given.",
+      "watch": "Air Force comment on Cloud One intrusion scope",
+      "bull": "A contained intrusion limited to the upgrade window would leave the Cloud-Based Command and Control and munitions tracking workloads intact and keep defence cloud migration budgets on their current path.",
+      "bear": "Evidence that air defence radar collation or the Theater Integrated Combat Munitions System across more than 200 locations was compromised would force remediation spending and slow contract awards to incumbent providers."
+    },
+    "geo": {
+      "signal": "Watch the entry of the initial pilot contingent of the US-backed International Stabilization Force into Gaza, approved by the Israeli cabinet with the stated mission of disarming Hamas, with no date given for the deployment.",
+      "watch": "International Stabilization Force pilot contingent entry",
+      "bull": "A pilot contingent that deploys without incident supports the US-brokered ceasefire of October 2025 and lowers the regional risk premium that Pompeo argues leads to a further round of US strikes.",
+      "bear": "A stalled or contested deployment, with National Security Minister Itamar Ben-Gvir opposing entry before Hamas surrenders weapons, keeps escalation risk live alongside the Iran blockade and Houthi pressure on Aden."
+    }
+  },
+  "stocks": {
+    "notable_movers": "Rocket Lab closed up 8.2 percent and Intuitive Machines closed up 9.4 percent at their last sessions, with smaller new-space names leading gains across the board, suggesting the market is pricing in sustained commercial launch and lunar activity demand. The broader defence primes -- LMT, RTX, NOC, BA and LHX -- each closed modestly higher, consistent with an elevated but not panicked conflict environment.",
+    "sector_outlook": "Sustained hostilities across the Iran war, Houthi pressure on Red Sea shipping, and Ukraines expanding deep-strike campaign all point to continued elevated demand for munitions, counter-UAS systems and satellite communications through at least Q2 2027."
+  },
+  "stories": [
+    {
+      "date": "2026-11-30",
+      "section": "space",
+      "headline": "Iran reportedly used Starlink to attack US forces",
+      "context": "The Washington Post, citing four people familiar with operations, reported that Iranian forces used SpaceX Starlink satellite internet terminals in the early days of the conflict to coordinate attacks after US-Israeli strikes damaged Irans conventional communications. SpaceX chief Elon Musk was reportedly enraged by the unauthorised use; Starlink is not licensed in Iran but its service remained active there, and a classified US Central Command report presented to Defence Secretary Pete Hegseth reportedly addressed the matter.",
+      "implication": "Commercial satellite connectivity infrastructure has become a decisive and uncontrollable battlefield asset, forcing operators, regulators and military planners to confront the absence of any enforceable geofencing at the point of terminal use in active conflict zones.",
+      "region": "Middle East",
+      "urgency": "URGENT",
+      "score": 90,
+      "source": "aljazeera_us",
+      "link": "https://www.aljazeera.com/news/2026/11/29/did-iran-use-musks-starlink-in-attacks-against-us-forces",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/AP25255329319393-1795954839.jpg?resize=1920%2C1440"
+    },
+    {
+      "date": "2026-11-30",
+      "section": "space",
+      "headline": "SpaceX launches Cygnus XL with 11,000 lbs of ISS supplies",
+      "context": "A SpaceX Falcon 9 carrying Northrop Grummans Cygnus XL spacecraft lifted off from Cape Canaveral Space Force Stations Space Launch Complex 40, delivering 11,000 pounds of supplies and science to the International Space Station on mission CRS-25. The first-stage booster completed its ninth flight and landed at Landing Zone 40; the Cygnus XL is scheduled to remain attached to the station through May 2027.",
+      "implication": "Northrop Grummans continued reliance on SpaceX for Cygnus missions -- with one additional Falcon 9 set aside -- underlines how the absence of Antares until at least late 2027 leaves a major prime dependent on a competitor for a core US government logistics contract.",
+      "region": "North America",
+      "urgency": "NORMAL",
+      "score": 55,
+      "source": "arcamax",
+      "link": "https://www.arcamax.com/newsheadlines/s-4354338",
+      "image": "https://resources.arcamax.com/newspics/401/40149/4014970.gif"
+    },
+    {
+      "date": "2026-11-30",
+      "section": "space",
+      "headline": "Governments spent $71.8B on space defence in 2025",
+      "context": "Novaspace analysis found governments invested approximately $71.8 billion globally in space defence and security activities in 2025, with the United States, China, Russia, Japan and France accounting for approximately 90 percent of that total. The concentration of spending reflects accelerating investment in secure satellite communications, space domain awareness, counterspace capabilities and missile defence as space transitions from a support domain to a contested operational one.",
+      "implication": "The extreme concentration of spending in five states means allied and partner nations outside that group face a widening capability gap that cannot be closed without pooled procurement or access agreements, creating durable demand for interoperable commercial space services.",
+      "region": "Global",
+      "urgency": "NORMAL",
+      "score": 55,
+      "source": "SpaceAgenda",
+      "link": "https://spacenews.com/governments-invest-71-8b-in-space-defense-as-militarization-of-space-accelerates/",
+      "image": "https://spacenews.com/wp-content/uploads/2025/04/novaspace-square.png"
+    },
+    {
+      "date": "2026-11-30",
+      "section": "defence",
+      "headline": "Hackers breach US Air Force Cloud One platform",
+      "context": "Hackers breached the US Air Forces Cloud One cloud computing platform, three people familiar with the matter told Reuters, with the intrusion discovered during a system upgrade within the past month and causing disruption across the platform. Among the systems hosted on Cloud One are Cloud-Based Command and Control, which collates air defence radar data from across North America, and the Theater Integrated Combat Munitions System, which tracks bombs and missiles across more than 200 US Air Force locations worldwide; the Air Force did not comment on operational status or the scope of data potentially accessed.",
+      "implication": "A breach touching munitions tracking across more than 200 locations is a supply-chain and operational-security event of the first order, raising immediate questions about the resilience of cloud-consolidated military logistics and the exposure of Leidos, the current platform prime contractor.",
+      "region": "North America",
+      "urgency": "URGENT",
+      "score": 92,
+      "source": "Defense News",
+      "link": "https://www.defensenews.com/pentagon/2026/11/27/hackers-breach-us-air-force-flagship-cloud-one-computing-platform/",
+      "image": "https://one.sightlinemg.com/wp-content/uploads/2026/08/US_Iran_26034637113421.jpg.jpg"
+    },
+    {
+      "date": "2026-11-30",
+      "section": "defence",
+      "headline": "Ukraine accelerates deep-strike campaign across seas",
+      "context": "Ukraine has been accelerating a deep-strike campaign that now stretches more than 1,500 miles and spans at least five seas, striking targets including a fuel terminal on the Arctic White Sea, a missile-propellant plant deep in Siberia, a military cargo ship set ablaze in the Baltic Sea, a warship sunk off Libya, and a section of the Crimea bridge sent into the sea. Russia retains a clear long-range strike advantage, using ballistic missiles that Ukraine is largely defenseless against without additional US-made interceptors, and is calculating it can outlast Ukraine through attrition.",
+      "implication": "Ukraines ability to strike targets more than 1,500 miles from its territory using uncrewed systems validates the operational model that every NATO member is now racing to replicate, sustaining procurement demand for long-range strike drones and maritime uncrewed surface vehicles well into 2027.",
+      "region": "Europe",
+      "urgency": "URGENT",
+      "score": 90,
+      "source": "hawaiitribune_herald",
+      "link": "https://www.hawaiitribune-herald.com/2026/11/29/nation-world-news/ukraines-deep-strikes-grow-in-scale-and-scope-across-russia-and-beyond/",
+      "image": "https://www.hawaiitribune-herald.com/wp-content/uploads/sites/6/2026/11/web1_UKRAINE-RUSSIA-3.jpg"
+    },
+    {
+      "date": "2026-11-30",
+      "section": "defence",
+      "headline": "Five nations sign 5.5bn euro CV9035 MkIV IFV deal",
+      "context": "BAE Systems Hagglunds signed a 5.5 billion euro contract to deliver 400 CV9035 MkIV Nordic Edition tracked infantry fighting vehicles to Finland, Lithuania, Netherlands, Norway and Sweden, with deliveries scheduled between 2029 and 2032 and a distributed supplier network located across the participating nations. Finnish Minister of Defence Antti Hakkanen announced Finland is purchasing 160 of the vehicles, which would give it the second-largest CV90 fleet.",
+      "implication": "A 400-vehicle, multi-nation production commitment with delivery stretching to 2032 locks in sustained Hagglunds revenue and creates a dense Nordic interoperability bloc that raises the entry cost for any competitor seeking to displace CV90 in the European land forces market.",
+      "region": "Europe",
+      "urgency": "NORMAL",
+      "score": 82,
+      "source": "Shephard Media",
+      "link": "https://www.shephardmedia.com/news/landwarfareintl/first-order-placed-for-cv90-mkiv-nordic-edition-infantry-fighting-vehicles/",
+      "image": "https://www.shephardmedia.com/media/cache/images/images/article/BAE_Systems_H%C3%A4gglunds_CV90__Finland_Lithuania_Netherlands_Norway_Sweden_infantry_fighting_vehicle-1/bba57458e4782621ecf6adcd54750770.jpg"
+    },
+    {
+      "date": "2026-11-30",
+      "section": "defence",
+      "headline": "Israel approves pilot entry of international force into Gaza",
+      "context": "Israels cabinet approved the entry of an initial pilot contingent of the US-backed International Stabilization Force into Gaza, with the stated mission of disarming Hamas; the force was established as part of the US-brokered ceasefire of October 2025. National Security Minister Itamar Ben-Gvir was the sole cabinet vote against the deployment, arguing foreign forces should not enter before Hamas surrenders its weapons, while Nickolay Mladenov, the Board of Peace high representative for Gaza, called the decision a critical and meaningful step.",
+      "implication": "The first foreign-force entry into Gaza under the US-brokered framework is a structurally significant checkpoint: success or failure of this pilot will determine whether the Board of Peace mechanism retains credibility as a post-conflict stabilisation instrument and whether reconstruction spending -- and associated contracts -- can begin.",
+      "region": "Middle East",
+      "urgency": "URGENT",
+      "score": 80,
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2025/05/AFP__20250520__47DP4T3__v1__HighRes__IsraelPalestinianConflict-1747733659.jpg?resize=1920%2C1440"
+    },
+    {
+      "date": "2026-11-30",
+      "section": "defence",
+      "headline": "Autonomous UK launches as new defence trade body for drones",
+      "context": "Autonomous UK, a new UK defence trade body with 16 founding member companies, launched at the RAF Club in London and issued a manifesto calling for a published, rising share of the defence budget for autonomous systems, reaching 5 percent by 2030, tracked under a single parliamentary budget line. The body warned that the MoDs budget for new uncrewed systems is set to fall from 330 million pounds in 2026-27 to 160 million pounds in 2029-30 under the current Defence Investment Plan, arguing the UK is falling behind allies and adversaries.",
+      "implication": "A formally organised drone industry lobby with direct parliamentary engagement, arriving precisely as the MoD autonomous budget is projected to halve, creates a focused political pressure point that could unlock emergency supplementary funding or reprogram existing budget lines before the 2027-28 spending round.",
+      "region": "Europe",
+      "urgency": "NORMAL",
+      "score": 72,
+      "source": "ukdefencejournal_org_uk",
+      "link": "https://ukdefencejournal.org.uk/drone-industry-body-wants-five-per-cent-of-defence-budget/",
+      "image": "https://ukdj.ams3.digitaloceanspaces.com/2026/11/Screenshot_20261117_103120_Chrome.jpg"
+    },
+    {
+      "date": "2026-11-30",
+      "section": "defence",
+      "headline": "France launches counter-drone industry pact to mid-2027",
+      "context": "France launched a counter-drone pact with its defence industry, adding a counter-drone dimension to its existing drone pact announced in June 2024, with the new initiative running to the end of summer 2027 and led by defence-industry association Gicat alongside Frances Directorate General for Armament. Junior minister for the armed forces Alice Rufo described the wars in Ukraine and the Middle East as a quite brutal reality check and said French forces have an urgent need for counter-drone capabilities, citing incidents including drone overflights of sensitive military sites.",
+      "implication": "Frances fast-track pact model -- cutting procurement red tape and linking firms directly with military end users -- is now being applied to counter-UAS for the second time in 18 months, signalling that Paris regards this as a structural procurement emergency rather than a routine modernisation cycle, and creating near-term contract opportunities for French and allied counter-drone suppliers.",
+      "region": "Europe",
+      "urgency": "NORMAL",
+      "score": 65,
+      "source": "Defense News",
+      "link": "https://www.defensenews.com/global/europe/2026/11/27/france-kicks-off-defense-industry-pact-to-build-up-counter-drone-efforts/",
+      "image": "https://one.sightlinemg.com/wp-content/uploads/2026/11/GettyImages-2281120838.jpg"
+    },
+    {
+      "date": "2026-11-30",
+      "section": "middle_east",
+      "headline": "Iran currency hits record low amid war and sanctions",
+      "context": "The US dollar traded at 3 million rials in Iranian exchange shops, a new record low, as Iran continues to absorb the economic impact of a US military blockade of its ports and expanded sanctions. The official Central Bank rate stands at approximately 1.96 million rials to the dollar, but the market rate is what most Iranians pay.",
+      "implication": "A collapsing rial signals deepening fiscal stress on Irans war economy, with direct implications for its ability to sustain military procurement and proxy operations across the region.",
+      "region": "Iran",
+      "urgency": "URGENT",
+      "score": 80,
+      "source": "newsday",
+      "link": "https://www.newsday.com/news/nation/west-bank-gaza-israel-november-29-2026-a07719",
+      "image": "https://cdn.newsday.com/ace/c:NGQ0M2ZhYTEtOGZkZi00:MjhhMjVjZjktZGI4Ny00/landscape/1280"
+    },
+    {
+      "date": "2026-11-30",
+      "section": "middle_east",
+      "headline": "Pompeo predicts Iran will try to break US blockade",
+      "context": "Former US Secretary of State Mike Pompeo predicted in an interview with Times Radios The General and the Journalist podcast that the effectiveness of the US blockade will eventually force Tehran to attempt to break it, triggering an escalation involving Israel and Gulf states that he said would lead to a new round of US strikes. Pompeo said ending the conflict required dismantling more of Irans missile and drone capacity and targeting the next set of leaders, describing his goal as an Iran sufficiently chastened to again drink from the poison chalice.",
+      "implication": "Pompeos scenario of a forced blockade-break and escalatory US response sets a plausible escalation ladder that regional defence planners and investors in missile defence and maritime security must price into their risk models.",
+      "region": "Iran / United States",
+      "urgency": "NORMAL",
+      "score": 65,
+      "source": "jpost",
+      "link": "https://www.jpost.com/american-politics/article-916380",
+      "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/748288"
+    },
+    {
+      "date": "2026-11-30",
+      "section": "middle_east",
+      "headline": "Coalition says Yemen war could end if Houthis accept UN plan",
+      "context": "Saudi-led coalition spokesperson Major-General Turki al-Maliki told Reuters the war in Yemen could end tomorrow if the Iran-aligned Houthis agreed to a UN-backed peace plan, while warning the coalition would do whatever it takes to defend Aden as Houthi fighters push within striking distance of the city. Riyadh has drawn a red line around Aden and is preparing for the conflict to stretch well into next year, with Houthi strikes on Saudi civilian and economic targets threatening the kingdoms push to attract foreign investment ahead of World Expo 2030.",
+      "implication": "Sustained Houthi pressure on Aden and continued Red Sea disruptions keep regional air defence demand elevated and threaten the commercial and infrastructure investment environment that Gulf states are actively cultivating.",
+      "region": "Yemen / Saudi Arabia",
+      "urgency": "NORMAL",
+      "score": 63,
+      "source": "jpost",
+      "link": "https://www.jpost.com/middle-east/article-916463",
+      "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/699061"
+    },
+    {
+      "date": "2026-11-30",
+      "section": "middle_east",
+      "headline": "Trump claims Iran missiles can reach Europe",
+      "context": "Speaking at his Mar-a-Lago residence during a Thanksgiving event with US military personnel, President Donald Trump claimed that Iran has missiles capable of reaching Europe while the United States was beyond their reach, and warned that Israel and other Middle Eastern countries could face nuclear attack if Tehran acquired nuclear weapons. The remarks came a day after Trump met NATO Secretary-General Mark Rutte in Florida, with a joint NATO statement identifying the conflict involving Iran and Russias war in Ukraine as the main topics of their talks.",
+      "implication": "Trumps public framing of Iranian missiles as a European threat increases pressure on NATO allies to accelerate missile defence investment and may shape upcoming allied burden-sharing discussions on theatre defence architecture.",
+      "region": "Iran / United States",
+      "urgency": "NORMAL",
+      "score": 60,
+      "source": "thefinancialdaily",
+      "link": "https://thefinancialdaily.com/trump-iran-missiles-warning/",
+      "image": "https://thefinancialdaily.com/uploads/news/2026/11/trump-claims-iranian-missiles-can-reach-europe-war-bf9b8e.webp"
+    },
+    {
+      "date": "2026-11-30",
+      "section": "ai_tech",
+      "headline": "DARPA and Ukraine race to field battlefield rescue drones",
+      "context": "Ukrainian innovators are pioneering frontline aerial drone evacuation of casualties, while DARPA is developing AI-assisted robots designed to find and assess injured troops and civilians on the battlefield, according to Defense News Weekly. The parallel programmes reflect a widening competition to apply autonomous systems to casualty extraction and medical triage in contested environments.",
+      "implication": "Military investment in AI-assisted casualty evacuation and autonomous triage systems is creating a new procurement category that sits at the intersection of autonomy, medical logistics and contested-environment robotics, with early movers likely to shape doctrine and contract opportunities across NATO.",
+      "region": "United States / Ukraine",
+      "urgency": "NORMAL",
+      "score": 55,
+      "source": "Defense News",
+      "link": "https://www.defensenews.com/video/2026/11/27/a-race-for-lifesaving-battlefield-drones-defense-news-weekly-full-episode-11-24-26/",
+      "image": "https://one.sightlinemg.com/wp-content/uploads/2026/11/DNW-846-FULL-SHOW-THUMB-1.png"
+    }
+  ]
+}
