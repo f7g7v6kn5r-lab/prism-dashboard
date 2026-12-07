@@ -1,0 +1,203 @@
+{
+  "date": "2026-12-07",
+  "executive_summary": "The Stockholm International Peace Research Institute reported that combined revenue for the worlds 100 largest arms manufacturers rose 7.7 percent in 2025 to a record $766 billion, while US Defense Secretary Pete Hegseth told the Reagan National Defense Forum that Trumps proposed $1.5 trillion military budget for 2027 is the bare minimum, against the $901 billion approved by Congress for 2026. The read is that demand is already in the revenue line while the 2027 appropriation is not, so European firms outside Russia up 13 percent to $182 billion and AI-focused entrants Anduril and Palantir are the cleaner exposure; a congressional number far below $1.5 trillion would prove that wrong. Watch the Knesset confidence vote on Gadi Eisenkots coalition, which Israeli analyst Nomi Bar-Yaacov said could be held by Wednesday: passage would cap escalation risk given his 46 declared supporters against the 61 needed, while failure leaves the vacuum Bar-Yaacov warned could restart the war on Iran.",
+  "market_sentiment": "BULLISH",
+  "geopolitical_risk": "CRITICAL",
+  "opportunity_of_the_day": "Edgerun Industries expects to sell its first hip-mounted exoskeletons to Ukrainian forces within four to six weeks and is in talks with US Army Combat Capabilities Development Command and US Special Operations Command; what this means is that soldier-load technology merits positioning now, conditional on that first Ukrainian sale actually closing.",
+  "risk_of_the_day": "Irans Islamic Revolutionary Guard Corps said five oil tankers were struck by explosions in the Strait of Hormuz, an account the Associated Press could not independently verify, and the United Kingdom Maritime Trade Operations reported an India-flagged vessel hit by an unidentified projectile east of Fujairah; the implication is that shipping risk pricing moves within days.",
+  "outlook": {
+    "space": {
+      "signal": "Indian space offers no dated near-term catalyst; the standing indicator is progress by NSIL and IN-SPACe in moving roughly 400 private startups into production roles, with the consortium contracted for end-to-end PSLV production targeting a first industry-built rocket launch around January to March 2027.",
+      "watch": "PSLV consortium first industry-built launch target",
+      "bull": "Visible progress toward the 3.65 to 4.1 lakh crore rupee target would open sustained manufacturing and launch work to private suppliers as ISRO refocuses on research.",
+      "bear": "Slippage leaves the 75,000 to 81,000 crore rupee sector state-dominated and private entrants without production revenue; AST fell 8 percent at the last close."
+    },
+    "defence": {
+      "signal": "Hegseth confirmed that a proposed sale of 60 Patriot missile interceptors to Ukraine has been awaiting his approval since August and has not yet been authorised, with the decision resting with him and no date given.",
+      "watch": "Hegseth decision on 60 Patriot interceptors for Ukraine",
+      "bull": "Authorisation would signal that interceptor stocks drawn down by the Iran war can support exports again, supporting the munitions and interceptor rebuild case inside the proposed $1.5 trillion request.",
+      "bear": "Continued non-authorisation signals stock depletion severe enough to block allied transfers, concentrating near-term spending on domestic replenishment rather than export volume."
+    },
+    "geo": {
+      "signal": "Iranian Foreign Minister Abbas Araghchi told the 24th Doha Forum that channels with the United States remain open if Washington shows sincerity, citing the June peace memorandum of understanding, while IRGC Navy commander Ali Azmaei declared the Strait of Hormuz remains closed, with no date given for any resumption of talks.",
+      "watch": "US-Iran talks signal versus Hormuz closure claim",
+      "bull": "Movement on the June memorandum basis would ease Gulf shipping risk and reduce the escalation premium around tanker and naval incidents.",
+      "bear": "A sustained closure claim alongside further tanker strikes keeps Gulf traffic constrained, insurance elevated and US naval forces exposed, as the F-16 loss near the strait showed."
+    }
+  },
+  "stocks": {
+    "notable_movers": "At its last close, Rocket Lab shed nearly 7 percent and AST SpaceMobile fell more than 8 percent, with Planet Labs and BlackSky each dropping more than 7 percent — a broad new-space selloff that signals risk-off positioning across the commercial space sector rather than company-specific news. Among the primes, Lockheed Martin gained modestly at its last close while Boeing fell more than 2 percent, reflecting divergent exposure to production ramp expectations versus delivery execution risk in a constrained-budget environment.",
+    "sector_outlook": "European defence primes are the structural beneficiary of a simultaneous US munitions drawdown, a $1.5 trillion Pentagon budget still unresolved in Congress, and European arms revenue growing at more than three times the pace of US peers — operators and allocators should weight European exposure accordingly through H1 2027."
+  },
+  "stories": [
+    {
+      "date": "2026-12-07",
+      "section": "space",
+      "headline": "Global arms revenue hits record $766B in 2025",
+      "context": "The Stockholm International Peace Research Institute reported that combined revenue for the worlds 100 largest arms manufacturers rose 7.7 percent in 2025 to a record $766 billion, with 85 of the 100 companies posting higher arms revenue. European firms outside Russia grew combined sales 13 percent to $182 billion, outpacing US company growth of 3.6 percent by more than three times, while AI-focused firms Anduril and Palantir posted the fastest growth in the top 100 and appeared in the ranking for the first time.",
+      "implication": "The divergence between European and US arms revenue growth rates, at a moment of concurrent US munitions depletion and unresolved Pentagon budget legislation, points to sustained European defence industrial outperformance as the structural trade for allocators over the next 12 to 18 months.",
+      "region": "Global",
+      "urgency": "NORMAL",
+      "score": 65,
+      "source": "Defense News",
+      "link": "https://www.defensenews.com/industry/2026/12/06/global-arms-industry-revenue-climbs-to-record-in-2025-sipri-reports/",
+      "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-2234156214.jpg"
+    },
+    {
+      "date": "2026-12-07",
+      "section": "space",
+      "headline": "India space sector targets 4.1 lakh crore with private push",
+      "context": "Indias space sector, currently valued at roughly 75,000 to 81,000 crore rupees, is undergoing a structural shift away from a purely state-run model as the government deploys NSIL and IN-SPACe to bring approximately 400 private startups into production roles. The intent is to scale the economy to 3.65 to 4.1 lakh crore rupees, with ISRO refocusing on research while industry absorbs manufacturing and launch operations, including under a contract for end-to-end production of the PSLV awarded to a consortium targeting a first industry-built rocket launch around January to March 2027.",
+      "implication": "For investors tracking emerging launch markets, Indias structured privatisation framework with a named regulatory body and a large startup cohort already in place represents a credible second-mover model that could generate procurement and partnership opportunities outside the US-China duopoly over the next five years.",
+      "region": "South Asia",
+      "urgency": "NORMAL",
+      "score": 55,
+      "source": "newindianexpress",
+      "link": "https://www.newindianexpress.com/explainers/2026/Dec/05/indias-space-sector-in-a-privatisation-flux",
+      "image": "https://cf-images.assettype.com/newindianexpress%2F2026-12-05%2F2rz4k71k%2FINDIA-SPACE-STARTUPS-ORBITAL-LAUNCH-NEW094744.JPG?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100"
+    },
+    {
+      "date": "2026-12-07",
+      "section": "defence",
+      "headline": "F-16 downed near Hormuz, pilot rescued by drone boat",
+      "context": "A US F-16 fighter jet went down near the Strait of Hormuz on Friday, with one military official telling Military Times the plane was shot down and CBS News reporting the jet is believed to have been downed by a surface-to-air missile. Iran said the jet was shot down in a friendly-fire engagement by another F-16, an account echoed by sources speaking to Air and Space Forces Magazine, while US President Donald Trump told Fox News the pilot is in great shape and acknowledged that nobody knows exactly what happened with the plane. The pilot was rescued by a Saronic Corsair drone boat.",
+      "implication": "A confirmed friendly-fire loss in a highly dynamic multi-threat environment near Hormuz is a direct indicator of the operational stress Hegseth described at the Reagan National Defense Forum, and validates concerns that degraded munitions stocks and compressed decision cycles are creating systemic risk for US air operations in the theatre.",
+      "region": "Middle East",
+      "urgency": "BREAKING",
+      "score": 95,
+      "source": "Defense News",
+      "link": "https://www.defensenews.com/global/mideast-africa/2026/12/04/us-f-16-goes-down-near-iran-pilot-rescued-by-drone-boat-report/",
+      "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/10120442.jpg"
+    },
+    {
+      "date": "2026-12-07",
+      "section": "defence",
+      "headline": "Hegseth calls $1.5T defense budget the bare minimum",
+      "context": "US Defense Secretary Pete Hegseth urged Congress at the Reagan National Defense Forum in Simi Valley to approve Trumps proposed $1.5 trillion military budget for 2027, describing it as the bare minimum needed to rebuild munitions stockpiles, expand drone and shipbuilding capacity and fund artificial intelligence, with the Iran war cited as having materially reduced US stocks of key interceptors and missiles. Hegseth also confirmed that a proposed sale of 60 Patriot missile interceptors to Ukraine has been awaiting his approval since August, with the transfer not yet authorised. Trumps request of $1.5 trillion represents a substantial increase from the $901 billion approved by Congress for 2026.",
+      "implication": "The unresolved Patriot sale and the explicit acknowledgement of depleted interceptor stocks in the same speech creates a compounding procurement signal for missile-defence system suppliers and munitions manufacturers, particularly those positioned to benefit from emergency restocking orders if Congress approves any portion of the $1.5 trillion request.",
+      "region": "North America",
+      "urgency": "URGENT",
+      "score": 90,
+      "source": "khaama",
+      "link": "https://www.khaama.com/hegseth-15-trillion-us-defense-budget/",
+      "image": "https://www.khaama.com/wp-content/uploads/2026/07/US-defense-Minister-Pete.png"
+    },
+    {
+      "date": "2026-12-07",
+      "section": "defence",
+      "headline": "Five tankers struck in Hormuz on prohibited routes, IRGC claims",
+      "context": "Irans Islamic Revolutionary Guard Corps said five oil tankers were struck by explosions and caught fire while allegedly attempting to use routes prohibited by Tehran through the Strait of Hormuz, accusing the vessels of transporting crude without authorisation, using prohibited routes with tracking systems disabled, and conducting unauthorised ship-to-ship transfers in the eastern part of the waterway. The Associated Press said it could not independently verify Irans account or footage broadcast by Iranian state television, and Iranian authorities did not explain the cause of the explosions. Separately, the United Kingdom Maritime Trade Operations reported that an India-flagged vessel was struck by an unidentified projectile in the Gulf of Oman, triggering a fire that was later extinguished, with the vessel anchored approximately 18 nautical miles east of Fujairah.",
+      "implication": "Regardless of attribution, near-daily tanker incidents on the Hormuz southern exit route — the lane the US Navy has been steering commercial traffic toward since the US-Iran ceasefire collapsed in July — are systematically eroding the operational case for that routing and elevating insurance and rerouting costs for every operator transiting the strait.",
+      "region": "Middle East",
+      "urgency": "URGENT",
+      "score": 90,
+      "source": "interestingengineering",
+      "link": "https://interestingengineering.com/military/five-tankers-explosions-hormuz-routes",
+      "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/image-1920x1080-25-1.jpg"
+    },
+    {
+      "date": "2026-12-07",
+      "section": "defence",
+      "headline": "Eisenkot forms government ahead of Knesset confidence vote",
+      "context": "Israeli opposition leader Gadi Eisenkot announced just before a midnight deadline on Sunday that he has formed a government and will present the coalition to the Knesset for a confidence vote this week, having secured support from 46 members of parliament, well short of the 61 seats needed for a majority in the 120-seat Knesset. Israeli analyst Nomi Bar-Yaacov of the Geneva Centre for Security Policy told Al Jazeera the vote could be held by Wednesday amid growing pressure to remove Netanyahu, while warning that the forces against Eisenkot are relentless and that a political vacuum with Netanyahu in power could restart the war on Iran.",
+      "implication": "A contested Knesset vote this week on a wartime government change introduces the highest near-term political volatility into the US-Israel-Iran conflict framework since the war began, with direct consequences for the diplomatic track that Qatar and the UAE have been pursuing with Washington.",
+      "region": "Middle East",
+      "urgency": "URGENT",
+      "score": 85,
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b15db44-1796594500.jpg?resize=1200%2C675"
+    },
+    {
+      "date": "2026-12-07",
+      "section": "defence",
+      "headline": "Araghchi says Iran open to US talks if Washington shows sincerity",
+      "context": "Iranian Foreign Minister Abbas Araghchi told the 24th Doha Forum in Qatar that diplomatic channels with the United States remain open if Washington demonstrates genuine commitment to negotiations, citing the peace memorandum of understanding signed between Tehran and Washington in June as an available basis for further talks. Separately, IRGC Navy commander Ali Azmaei declared the Strait of Hormuz remains closed and threatened to break the US naval blockade, saying maritime traffic through the corridor had fallen from more than 3,600 vessels a month to just five or six vessels a day.",
+      "implication": "The simultaneous public offer of diplomacy from Araghchi and an operational declaration of continued blockade from the IRGC Navy commander signals that Irans negotiating position and its operational posture are running on separate tracks — a split that makes any agreement fragile by design and complicates confidence-building for any operator or investor pricing a Hormuz reopening.",
+      "region": "Middle East",
+      "urgency": "URGENT",
+      "score": 85,
+      "source": "nationalheraldindia",
+      "link": "https://www.nationalheraldindia.com/international/irans-foreign-minister-abbas-araghchi-says-diplomacy-still-possible-if-us-shows-seriousness",
+      "image": "https://cf-images.assettype.com/nationalherald%2F2026-12-06%2F5ubuds8w%2F202612064036752.jpg?rect=0%2C0%2C680%2C357&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100"
+    },
+    {
+      "date": "2026-12-07",
+      "section": "defence",
+      "headline": "Russia expands military sites along NATOs Nordic-Arctic flank",
+      "context": "Commercial satellite imagery reviewed by military analysts shows Russia has rapidly expanded facilities at five locations stretching from the Leningrad region to the Arctic since Finland and Sweden joined NATO, with new troop housing, equipment storage and training grounds visible. Finnish military analyst Emil Kastehelmi of the Black Bird Group said the construction aligns with a Russian military reorganisation launched in 2024 that re-established the Leningrad Military District, responsible for territory facing the Nordic and Baltic countries, following an extension of NATOs direct border with Russia by more than 1,300 kilometres. Forensic imagery analyst William Goodhind of Contested Ground said the greatest risk stemmed from a potential imbalance of forces in Russias favour and noted the speed and scale of construction as an indication of its priority.",
+      "implication": "Confirmed Russian force posture expansion along the Nordic-Arctic flank, concurrent with Austria extending compulsory military service to nine months and all 27 European top-100 arms firms growing revenue in 2025, reinforces the structural case for European defence investment as a multi-year programme rather than a cyclical response.",
+      "region": "Europe",
+      "urgency": "URGENT",
+      "score": 80,
+      "source": "Defense News",
+      "link": "https://www.defensenews.com/global/europe/2026/12/04/russia-expands-military-sites-near-finland-as-tensions-with-europe-mount/",
+      "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/2026-12-04T080423Z_1_LYNXMPEMB30HM_RTROPTP_4_UKRAINE-CRISIS-RUSSIA-NATO.jpg"
+    },
+    {
+      "date": "2026-12-07",
+      "section": "middle_east",
+      "headline": "Iran claims five tankers hit in Hormuz; cause unverified",
+      "context": "Irans Islamic Revolutionary Guard Corps announced on Saturday that five tankers had been struck by explosions and caught fire while allegedly attempting to transport crude through routes prohibited by Tehran in the Strait of Hormuz, accusing the vessels of smuggling, navigating with tracking systems disabled and conducting unauthorised ship-to-ship transfers in the eastern part of the strait. Irans account has not been independently verified and the exact cause of the explosions remains unclear; separately, the United Kingdom Maritime Trade Operations and maritime security firm Vanguard reported that an Indian-flagged oil tanker was struck by an unidentified projectile in the Gulf of Oman approximately 18 nautical miles east of Fujairah, with the fire extinguished and all crew reported safe.",
+      "implication": "Escalating tanker incidents across the southern Hormuz exit route and the Musandam Peninsula are raising the operational risk calculus for maritime insurers and navies deploying autonomous surface vessels in the region.",
+      "region": "Strait of Hormuz / Gulf of Oman",
+      "urgency": "URGENT",
+      "score": 88,
+      "source": "nationthailand",
+      "link": "https://www.nationthailand.com/news/world/40074334",
+      "image": "https://media.nationthailand.com/uploads/images/md/2026/12/KIRNceJiN7UOKJTv7Hbk.webp"
+    },
+    {
+      "date": "2026-12-07",
+      "section": "middle_east",
+      "headline": "Bahrain unrest risks strategic spillover amid Iran conflict",
+      "context": "New protests have emerged in Bahrain following a mass trial that resulted in 64 life sentences and five 15-year prison terms, mostly targeting Shiite Muslim clerics accused of collaborating with Iran, with demonstrators calling for an end to King Hamad bin Isa Al Khalifas 27-year rule, according to Newsweek citing Armed Conflict Location and Event Data analyst Ameneh Mehvar. Bahrain is the only Gulf Cooperation Council state hosting both the US Navy hub in the Middle East and a majority-Shiite population with a history of Iran-aligned political currents, making internal unrest strategically significant at a time when the broader region is under pressure from US-Iran hostilities. Mehvar said Bahrain is experiencing its largest wave of demonstrations in more than five years and that any serious threat to the monarchys hold on power would have implications far beyond Bahrain.",
+      "implication": "Instability in Bahrain, home to the US Fifth Fleet headquarters, would directly threaten the command hub for US naval operations across the Gulf and could force a costly reassessment of basing arrangements for regional defence operators.",
+      "region": "Bahrain",
+      "urgency": "URGENT",
+      "score": 78,
+      "source": "newsweek",
+      "link": "https://www.newsweek.com/irans-hidden-fourth-front-looms-in-saudi-arabias-backyard-12788024",
+      "image": "https://assets.newsweek.com/wp-content/uploads/2026/12/GettyImages-2282697283.jpg?w=1200&crop=1"
+    },
+    {
+      "date": "2026-12-07",
+      "section": "ai_tech",
+      "headline": "Edgerun exoskeleton nears Ukraine and US military sales",
+      "context": "Edgerun Industries, a startup making a hip-mounted military exoskeleton tested in Ukraine since March, expects to sell its first units to Ukrainian forces within four to six weeks and is in talks with US Army Combat Capabilities Development Command and US Special Operations Command that could lead to a sales contract within months, CEO David Venegas told Defense News. The current exoskeleton adds torque to hip movement using electric actuators, reducing the effort of moving with a combat load by between 30 percent and 45 percent, with the device weighing around 6 pounds and operating for 12 hours on a swappable drone battery. Venegas attributed key advances in actuator technology to the $50 billion investment boom in humanoid robotics over the past five years.",
+      "implication": "Combat-tested autonomous actuation technology crossing from the humanoid-robot sector into fielded military exoskeletons signals a convergence that could accelerate procurement interest from NATO armies grappling with soldier load burdens.",
+      "region": "France / Ukraine / United States",
+      "urgency": "NORMAL",
+      "score": 65,
+      "source": "Defense News",
+      "link": "https://www.defensenews.com/industry/techwatch/2026/12/04/exoskeleton-maker-edgerun-close-to-sales-to-ukraine-and-us-ceo-says/",
+      "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/Screen-Shot-2026-12-04-at-14.42.30.png"
+    },
+    {
+      "date": "2026-12-07",
+      "section": "ai_tech",
+      "headline": "US Army adopts open-architecture doctrine for new weapons",
+      "context": "US Army Under Secretary Mike Obadal told the Association of the US Army LANDEURO conference in Wiesbaden on December 4 that modularity and open systems architecture are the two governing principles of the Armys new acquisition strategy, arguing that closed proprietary interfaces lock the military into single vendors for years while open architectures allow best-of-breed integration and lower barriers for smaller companies. Obadal cited lessons from the war in Ukraine, where sensors, electronic warfare, precision fires and low-cost drones have eliminated any sanctuary for command posts or logistics nodes, as the operational driver for the doctrinal shift. He outlined three core investment priorities: long-range network fires, artificial intelligence-enabled software and tactical autonomy.",
+      "implication": "An Army-wide open-architecture mandate creates structural procurement opportunities for smaller technology firms and software-defined systems providers that would previously have been locked out of large platform programmes.",
+      "region": "United States / Europe",
+      "urgency": "NORMAL",
+      "score": 60,
+      "source": "Defense News",
+      "link": "https://www.defensenews.com/land/2026/12/04/us-army-to-prioritize-plug-and-play-features-in-spending-on-new-weapons/",
+      "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-2291585478.jpg"
+    },
+    {
+      "date": "2026-12-07",
+      "section": "ai_tech",
+      "headline": "Cimarron adopts SPARK Pro for AURORA control-critical core",
+      "context": "Cimarron has selected AdaCores SPARK Pro formally verifiable programming language for the control-critical core of its AURORA reusable middleware framework for space-system applications, implementing execution arbitration, actuation limiting, redundancy management and fault-response decision logic in SPARK while keeping remaining operational and advisory functions in a memory-safe language. The architecture uses a deterministic frame-based execution model in which autonomy and AI functions may propose actions but cannot command actuators directly, with SPARK provers running as a dedicated proof stage in Cimarrons continuous integration workflow.",
+      "implication": "Formal verification of the control-critical path in on-orbit middleware raises the assurance bar for autonomous spacecraft operations and could become a procurement baseline requirement as space agencies and operators increase reliance on autonomous fault management.",
+      "region": "United States",
+      "urgency": "NORMAL",
+      "score": 45,
+      "source": "SpaceAgenda",
+      "link": "https://spacenews.com/cimarron-selects-adacores-spark-pro-for-aurora-resilient-space-middleware/",
+      "image": null
+    }
+  ]
+}
