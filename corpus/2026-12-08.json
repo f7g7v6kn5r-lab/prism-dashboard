@@ -1,0 +1,229 @@
+{
+  "date": "2026-12-08",
+  "executive_summary": "The Stockholm International Peace Research Institute reported that combined revenue for the 100 largest arms manufacturers rose 7.7 percent in 2025 to $766 billion, with European producers outside Russia up 13 percent to $182 billion against US company growth of 3.6 percent and Anduril and Palantir posting the fastest growth in the top 100, while US Army Col. Steven Rachamim told the LANDEURO conference in Wiesbaden on 4 December that allied forces must counter more than 1,500 threats per day including over 1,200 one-way attack drones. The read is that European budgets and drone-saturated threat volumes are setting the growth rate rather than US programmes, favouring European suppliers and software-led entrants, and I am wrong if that demand is absorbed by incumbent US primes instead. Watch the NATO Eastern Flank Deterrence Initiative initial counter-drone operational capability targeted for 2027: movement toward the common interoperable data backbone Rachamim called for would be bullish for AI-led suppliers, while allies retaining separate systems would cap the addressable programme.",
+  "market_sentiment": "NEUTRAL",
+  "geopolitical_risk": "HIGH",
+  "opportunity_of_the_day": "European arms producers outside Russia, all 27 of them in the SIPRI top 100, grew combined sales 13 percent to $182 billion, and Anduril and Palantir entered the top 100 for the first time. The implication is that counter-drone and autonomy exposure is the better risk-adjusted add while allied capability targets stay set on 2027.",
+  "risk_of_the_day": "The Islamic Revolutionary Guard Corps claimed three oil tankers caught fire after striking naval mines in the Strait of Hormuz, and UK Maritime Trade Operations confirmed a report of a tanker struck by an unknown projectile there. What this means is that one verified hull loss reprices war-risk insurance and tanker routing within days.",
+  "outlook": {
+    "space": {
+      "signal": "No space event in these stories carries a date inside this week, so the standing indicator is the Amazon LEO deployment run-rate of more than 400 satellites across 15 launches, ahead of the no fewer than 120 New Glenn 9x4 launches contracted from 2029.",
+      "watch": "Amazon LEO satellite deployment run-rate",
+      "bull": "A sustained deployment pace supports the roughly $140 billion valuation set in the Blue Origin round and the supplier base feeding high-cadence New Glenn work.",
+      "bear": "A stalling pace pushes the burden onto the 2029 start of the 9x4 campaign and keeps small-cap space names under pressure, with LUNR down 5.7 percent and BKSY down 6.5 percent at the last close."
+    },
+    "defence": {
+      "signal": "The trigger is progress toward the NATO Eastern Flank Deterrence Initiative initial counter-drone operational capability in 2027 and the threat volume of more than 1,500 per day cited by Col. Steven Rachamim.",
+      "watch": "NATO counter-drone initial capability for 2027",
+      "bull": "Allied movement toward a common interoperable data backbone would widen orders for counter-drone and AI-led suppliers such as Anduril and Palantir, both new to the SIPRI top 100.",
+      "bear": "Allies keeping fully separate systems fragments the requirement, slows the 2027 target and limits the revenue pull-through from the 7.7 percent sector growth reported for 2025, with NOC down 2.0 percent and BA down 2.7 percent at the last close."
+    },
+    "geo": {
+      "signal": "The trigger is further incident reporting in the Strait of Hormuz, where the Islamic Revolutionary Guard Corps claimed three tankers caught fire on mines and UK Maritime Trade Operations confirmed a report of a tanker struck by an unknown projectile, with the US-Iran war in its ninth month.",
+      "watch": "Strait of Hormuz shipping incident reports",
+      "bull": "Follow-through from the side meeting among Qatar, Iran, Saudi Arabia, Egypt, Turkey and Pakistan on de-escalation would ease the daily attacks the Qatar Prime Minister called the new normal and compress energy and shipping risk premia.",
+      "bear": "More strikes on vessels alongside stalled talks, after President Trump said last week he was not looking for an agreement with Iran, extend the blockade fight and raise escort, insurance and rerouting costs."
+    }
+  },
+  "stocks": {
+    "notable_movers": "At their last close, defence primes moved broadly lower, with BA shedding 2.7 percent and NOC falling 2.0 percent, while LUNR dropped 5.7 percent and BKSY fell 6.5 percent, suggesting new-space names bore heavier selling pressure than the established primes. The across-the-board declines, with no major name in positive territory, reflect a market pricing in both operational risk in the Strait of Hormuz corridor and political risk around the US budget deadline rather than any single programme-specific event.",
+    "sector_outlook": "European and Indo-Pacific defence procurement acceleration, driven by the structural demand SIPRI quantified at $766 billion in 2025 arms revenue, is likely to sustain through 2027 regardless of US political turbulence, but investors should expect volatility around the US congressional funding vote this week to create entry and exit inflection points in both primes and allied-nation integrators."
+  },
+  "stories": [
+    {
+      "date": "2026-12-08",
+      "section": "space",
+      "headline": "NASA releases first Roman Space Telescope images",
+      "context": "NASA unveiled the first images from the Nancy Grace Roman Space Telescope during a live broadcast at the American Geophysical Union Annual Meeting in San Francisco, with NASA Administrator Jared Isaacman presenting the results after the telescope launched in August. Roman has a panoramic field of view 100 times larger than the Hubble Space Telescope and produced a single image of more than 10 billion pixels showing the centre of the Milky Way containing 300 million stars.",
+      "implication": "Roman's operational first-light confirmation validates the telescope as a functioning flagship asset, sustaining the case for continued NASA investment in large-aperture survey infrastructure and signalling readiness for the dark energy and exoplanet science programmes that underpin future mission planning cycles.",
+      "region": "North America",
+      "urgency": "URGENT",
+      "score": 72,
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/8/nasa-reveals-breathtaking-first-images-from-roman-space-telescope?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b17385e-1796683870.jpg?resize=1200%2C630"
+    },
+    {
+      "date": "2026-12-08",
+      "section": "space",
+      "headline": "Amazon LEO signs for 120 New Glenn 9x4 launches",
+      "context": "Amazon LEO, the broadband constellation previously known as Project Kuiper, has contracted Blue Origin to perform no fewer than 120 launches using an upgraded version of the New Glenn rocket designated 9x4, starting in 2029. The 9x4 configuration carries nine engines on its first stage and four on its second, generating 6.4 million pounds of thrust at liftoff, and the deal follows the constellation reaching more than 400 satellites deployed across 15 launches.",
+      "implication": "A 120-launch commitment starting in 2029 gives Blue Origin a substantial anchor manifest for its next-generation vehicle at a moment when it is competing directly with SpaceX for commercial and government launch volume, and it accelerates the timeline for the Amazon LEO constellation to reach global coverage and generate commercial revenue.",
+      "region": "North America",
+      "urgency": "NORMAL",
+      "score": 62,
+      "source": "autoevolution",
+      "link": "https://www.autoevolution.com/news/upgraded-blue-origin-new-glenn-rocket-gets-its-first-gig-to-launch-internet-satellites-for-amazon-279499.html",
+      "image": "https://s1.cdn.autoevolution.com/images/news/upgraded-blue-origin-new-glenn-rocket-gets-its-first-gig-to-launch-internet-satellites-for-amazon-279499_1.jpg"
+    },
+    {
+      "date": "2026-12-08",
+      "section": "defence",
+      "headline": "CENTCOM: F-16 likely downed by friendly fire near Hormuz",
+      "context": "US Central Command said its preliminary assessment indicates a US Air Force F-16 that crashed near the Strait of Hormuz on 4 December was downed by incorrect targeting by another US aircraft, with the pilot conducting an emergency ejection. The incident occurred amid multiple aerial drone and missile threats launched by Irans Islamic Revolutionary Guard Corps towards commercial shipping and US forces, and a full investigation is ongoing; the pilot was rescued by the Saronic Corsair drone boat before Air Force combat search-and-rescue helicopters recovered him off Omans coast.",
+      "implication": "A confirmed friendly-fire loss of a US combat aircraft in the Strait of Hormuz corridor underscores the degraded situational awareness created by sustained IRGC multi-domain pressure, raising the operational risk calculus for all commercial and military operators transiting the waterway and increasing pressure on identification-friend-or-foe technology procurement cycles.",
+      "region": "Middle East",
+      "urgency": "URGENT",
+      "score": 95,
+      "source": "thestar_my",
+      "link": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/07/middle-east-conflict---friendly-fire-likely-caused-us-f-16-crash-near-strait-of-hormuz-says-centcom",
+      "image": "https://apicms.thestar.com.my/uploads/images/2026/12/07/4251019.jpg"
+    },
+    {
+      "date": "2026-12-08",
+      "section": "defence",
+      "headline": "Israel and IAI complete first Arrow 4 flight test",
+      "context": "The Israeli Ministry of Defense and Israel Aerospace Industries announced on 2 December the first successful flight test of the Arrow 4 ballistic missile interceptor, developed jointly with the US Missile Defense Agency since February 2021, with the announcement made at DefenseTech Week in Tel Aviv. The Arrow 4 is designed to replace the Arrow 2 and targets maneuverable reentry vehicles and hypersonic glide vehicles, with officials confirming that wartime modifications from the 2026 Iran conflict have been integrated and that serial manufacturing preparations are underway ahead of a projected 2027 production start.",
+      "implication": "First flight-test success for Arrow 4, with wartime lessons already embedded and a 2027 production start projected, compresses the timeline for Israel to field hypersonic-capable intercept capability and signals near-term procurement opportunities for US Missile Defense Agency co-production partners and Israeli defence integrators.",
+      "region": "Middle East",
+      "urgency": "URGENT",
+      "score": 88,
+      "source": "armyrecognition",
+      "link": "https://www.armyrecognition.com/news/army-news/2026/israel-completes-first-arrow-4-missile-flight-test-to-counter-irans-future-ballistic-threats",
+      "image": "https://www.armyrecognition.com/images/stories/news/2026/december/Israel%20completes%20first%20Arrow%204%20missile%20flight%20test%20to%20counter%20Irans%20future%20ballistic%20threats%20925%20001.jpg"
+    },
+    {
+      "date": "2026-12-08",
+      "section": "defence",
+      "headline": "Global arms revenue rises 7.7% to $766B in 2025",
+      "context": "The Stockholm International Peace Research Institute reported that combined revenue for the worlds 100 largest arms manufacturers rose 7.7 percent in 2025 to $766 billion, with 85 of the top 100 firms recording higher arms revenue. European arms producers outside Russia, all 27 companies in the SIPRI top 100, grew combined sales 13 percent to $182 billion, outpacing US company revenue growth of 3.6 percent, with AI-focused firms Anduril and Palantir posting the fastest growth across the entire top 100 and both appearing in the top 100 for the first time.",
+      "implication": "European arms producers growing at three times the US pace within a record global market confirms that the structural demand shift triggered by Russias 2022 invasion is now a durable multi-year revenue cycle, and the outperformance of AI-focused entrants signals that platform-agnostic software and autonomy firms are capturing a disproportionate share of new spending.",
+      "region": "Global",
+      "urgency": "NORMAL",
+      "score": 78,
+      "source": "Defense News",
+      "link": "https://www.defensenews.com/industry/2026/12/06/global-arms-industry-revenue-climbs-to-record-in-2025-sipri-reports/",
+      "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-2234156214.jpg"
+    },
+    {
+      "date": "2026-12-08",
+      "section": "defence",
+      "headline": "Royal Navy to trial Northrop Talon CCA from carrier in 2027",
+      "context": "The British Royal Navy announced it will conduct an autonomous takeoff of Northrop Grummans Talon fixed-wing Collaborative Combat Aircraft from an unmodified Queen Elizabeth-class flight deck in late 2027, with the drone then completing an autonomous flight and landing at an inland airfield. The trial is part of the Royal Navys Project Vanquish, intended to generate real-world evidence of how uncrewed systems can operate alongside F-35Bs and helicopters in a hybrid carrier air wing, according to First Sea Lord Gen. Sir Gwyn Jenkins.",
+      "implication": "A funded 2027 carrier trial for a fixed-wing CCA on a Queen Elizabeth-class deck without modifications establishes the Royal Navy as the first to test this integration architecture, creating a reference case that could accelerate allied procurement of Talon or competing CCA platforms across NATO carrier operators.",
+      "region": "Europe",
+      "urgency": "NORMAL",
+      "score": 75,
+      "source": "Defense News",
+      "link": "https://www.defensenews.com/global/europe/2026/12/07/british-navy-to-launch-northrops-talon-combat-drone-from-aircraft-carrier/",
+      "image": "https://one.sightlinemg.com/wp-content/uploads/2026/10/Talon-Blue-FF_resized.jpg.jpg"
+    },
+    {
+      "date": "2026-12-08",
+      "section": "defence",
+      "headline": "Ukraine expects Russian attack pace to hold until April",
+      "context": "Mykhailo Drapati, Commander-in-Chief of the Ukrainian Armed Forces, said in his first media appearance since taking office that Ukraine expects the current pace of Russian attacks to continue until April of next year, basing that estimate on intercepted intelligence documents indicating Moscow has set a timeframe for intensive offensive operations ending next spring. Russian forces conducted precision strikes on a cargo ship loaded with weapons at Chornomorsk port and attacked a landing craft maintenance facility in Kryvyi Rih using suicide drones, while air attacks on Kharkiv injured ten people including two children.",
+      "implication": "A Ukrainian military assessment that the current operational tempo holds through April 2027 extends the runway for European air defence, artillery and drone procurement programmes and sustains demand for the munition types being consumed at current rates across the front.",
+      "region": "Europe",
+      "urgency": "URGENT",
+      "score": 72,
+      "source": "alquds_ar",
+      "link": "https://alquds.com/en/posts/283518-moscow-targets-weapons-ship-in-odesa-kyiv-expects-attacks-to-continue-until-next",
+      "image": "https://cdn.alquds.com/uploads/cba6027a5e49b67787519a4827ad40f0.jpg"
+    },
+    {
+      "date": "2026-12-08",
+      "section": "defence",
+      "headline": "US Army calls for NATO common data backbone on counter-drone",
+      "context": "US Army Col. Steven Rachamim, commander of the 52nd Air Defense Artillery Brigade, told the Association of the US Army LANDEURO conference in Wiesbaden on 4 December that allied forces must now counter more than 1,500 threats per day including over 1,200 one-way attack drones and hundreds of cruise and ballistic missiles. With NATOs Eastern Flank Deterrence Initiative targeting an initial counter-drone operational capability in 2027, Rachamim called for a common interoperable data backbone to allow allies to share targeting data while retaining operational control of their own systems.",
+      "implication": "A stated requirement to counter 1,500 daily threats and an initial operational capability target of 2027 under the Eastern Flank Deterrence Initiative creates a compressed procurement window for interoperable counter-drone data architecture, favouring vendors with existing NATO-qualified data-link and sensor-fusion solutions over clean-sheet competitors.",
+      "region": "Europe",
+      "urgency": "NORMAL",
+      "score": 68,
+      "source": "Defense News",
+      "link": "https://www.defensenews.com/global/europe/2026/12/07/us-army-officials-want-unique-data-backbone-to-power-nato-eastern-defense/",
+      "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-2273233313.jpg"
+    },
+    {
+      "date": "2026-12-08",
+      "section": "middle_east",
+      "headline": "US lacks Iran exit strategy as war enters ninth month",
+      "context": "Qatar Prime Minister Sheikh Mohammed bin Abdulrahman bin Jassim Al Thani warned at the Doha Forum on Sunday that diplomacy is the only way to stop what he called the new normal of daily attacks on vessels in the Strait of Hormuz, as Washington and Tehran have yet to reach a deal. The US-Iran war, which began in February alongside Israel, has stretched into its ninth month following the collapse of a June memorandum of understanding, with Iranian attacks on the naval blockade intensifying and diplomatic talks stalled, while US President Donald Trump said last week he was not looking for an agreement with Iran.",
+      "implication": "The absence of a declared US exit strategy prolongs shipping disruption in the Strait of Hormuz, sustaining elevated risk premiums for defence operators and energy logistics firms with Gulf exposure.",
+      "region": "Qatar / Gulf region",
+      "urgency": "URGENT",
+      "score": 90,
+      "source": "aljazeera_us",
+      "link": "https://www.aljazeera.com/news/2026/12/7/does-the-us-have-an-exit-strategy-for-the-iran-war",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/10/reuters_6ae2f179-1793257849.jpg?resize=1920%2C1440"
+    },
+    {
+      "date": "2026-12-08",
+      "section": "middle_east",
+      "headline": "IRGC claims tanker fires from mines in Strait of Hormuz",
+      "context": "Irans Islamic Revolutionary Guard Corps claimed that three oil tankers caught fire after striking naval mines in the Strait of Hormuz, alleging the vessels were using a restricted southern passage under US air cover, and warned ships against taking unauthorised routes. The UK Maritime Trade Operations separately confirmed receiving a report on 7 December of a tanker struck by an unknown projectile in the Strait of Hormuz, with no damage or environmental impact reported and all crew safe, and advised vessels to transit with caution.",
+      "implication": "Competing IRGC claims and independent UKMTO incident reports in the same waterway on the same day illustrate the persistent threat environment that continues to push up war-risk insurance premiums and disrupt commercial shipping through the Strait of Hormuz.",
+      "region": "Strait of Hormuz",
+      "urgency": "URGENT",
+      "score": 83,
+      "source": "gulfnews",
+      "link": "https://gulfnews.com/uae/middle-east-conflict-iran-supreme-leader-yet-to-approve-nuclear-talks-as-two-tankers-report-incidents-in-strait-of-hormuz-1.500773622",
+      "image": "https://media.assettype.com/gulfnews%2F2026-12-07%2Feovne9lg%2FHY8mJ1FWwAA8KgE.png?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100"
+    },
+    {
+      "date": "2026-12-08",
+      "section": "middle_east",
+      "headline": "Doha Forum: Regional leaders call for new security architecture",
+      "context": "At the Doha Forum, Turkish Foreign Minister Hakan Fidan said that reliance on the hegemon comes with a price and called for regional ownership of security problems, as leaders stressed a new security architecture was needed. A readout of a side meeting among Qatar, Iran, Saudi Arabia, Egypt, Turkey and Pakistan said talks focused on de-escalation and strengthening security and stability in the region, while an Omani military official noted that each Gulf country still coordinates with Washington before taking action.",
+      "implication": "Calls for a new Gulf security architecture signal growing appetite for indigenous and multilateral defence procurement, reducing the assumption that US-supplied systems will remain the default for regional allies.",
+      "region": "Qatar",
+      "urgency": "NORMAL",
+      "score": 65,
+      "source": "semafor",
+      "link": "https://www.semafor.com/article/12/07/2026/a-debate-over-the-hegemon-in-doha",
+      "image": "https://img.semafor.com/a056551b5b268a91b4c1281056cd8ba33ddb2979-1600x1116.jpg?rect=0,138,1600,840&w=1200&h=630&q=75&auto=format"
+    },
+    {
+      "date": "2026-12-08",
+      "section": "ai_tech",
+      "headline": "House releases Nvidia lawyer transcript on Megaspeed",
+      "context": "Members of the US House of Representatives published a 183-page transcript of their closed-door session with Nvidia general counsel Tim Teter, revealing how Nvidia engaged with the Singapore-based cloud computing firm Megaspeed, which is under scrutiny for allegedly diverting Nvidias AI chips to China in breach of US export restrictions. Teter told House chairs that Nvidias vetting process did not find any red flags when Megaspeed was onboarded, and said the company placed Megaspeed on a block list in October 2025 after an inspection in Malaysia where Nvidia did not get the transparency it needed.",
+      "implication": "Congressional scrutiny of Nvidias chip export controls and the Megaspeed investigation signals that tighter AI chip export enforcement is imminent, directly affecting defence-AI supply chains and any prime contractor relying on Nvidia compute for classified or dual-use programmes.",
+      "region": "United States",
+      "urgency": "URGENT",
+      "score": 70,
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/8/us-lawmakers-release-transcript-of-talk-with-nvidias-top-lawyer-tim-teter?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-02T140059Z_310974290_RC2PZOAD7NQD_RTRMADP_3_NVIDIA-CEO-LAWYER-1796268940.jpg?resize=1920%2C1440"
+    },
+    {
+      "date": "2026-12-08",
+      "section": "ai_tech",
+      "headline": "Nvidia shareholder sues board over CEO rehiring",
+      "context": "A shareholder lawsuit filed in the Delaware Court of Chancery accuses Nvidias board of breaching fiduciary duties by rehiring Jensen Huang as CEO after he admitted before Congress to an intimate relationship with Alice Huang, the former Megaspeed executive at the centre of an investigation into the alleged diversion of Nvidia AI chips to China in violation of US export restrictions. The suit argues the board has entrusted the companys principal public voice to someone whose credibility is now in question, and seeks to recover damages including those related to a $290 billion share repurchase plan the board authorised when the stock was allegedly artificially inflated.",
+      "implication": "A shareholder suit targeting the boards governance decision over AI chip security creates legal overhang on Nvidia at precisely the moment regulators may impose new export controls, adding compliance and reputational risk for defence customers procuring Nvidia-based AI infrastructure.",
+      "region": "United States",
+      "urgency": "NORMAL",
+      "score": 65,
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/economy/2026/12/7/nvidia-investor-sues-board-for-damage-caused-by-rehiring-huang",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b11ac03740e-1796320259.jpg?resize=1920%2C1440"
+    },
+    {
+      "date": "2026-12-08",
+      "section": "investment",
+      "headline": "Guatemala receives $5M US military equipment package",
+      "context": "The Guatemalan Army received a $5.03 million equipment purchase from the United States that includes approximately 14,000 items of military equipment comprising M4A1 rifles, M240 machine guns, grenade launchers and magazines, delivered in phases as part of a wider military modernisation programme. The procurement is part of a bilateral cooperation effort to strengthen ground, air and naval force capabilities against drug trafficking and organised crime along Guatemalas borders, with some weapons assigned to the Special Jungle Operations Brigade in the department of Peten, which borders Mexico and Belize.",
+      "implication": "A phased US arms sale to Guatemala illustrates how Central American border security demand is opening incremental procurement channels for US defence manufacturers, with follow-on deliveries expected as the modernisation programme continues.",
+      "region": "Guatemala",
+      "urgency": "NORMAL",
+      "score": 50,
+      "source": "dialogo_americas",
+      "link": "https://dialogo-americas.com/articles/guatemala-strengthens-military-capabilities-to-combat-transnational-crime/",
+      "image": null
+    },
+    {
+      "date": "2026-12-08",
+      "section": "ipo_watch",
+      "headline": "Blue Origin closes $10B-plus first external funding round",
+      "context": "Blue Origin closed a funding round of more than $10 billion, its first from external investors, led by Coatue and Jeff Bezos, with participation from OpenAI, Nvidia, Amazon, JPMorgan Chase, Goldman Sachs and Fidelity, valuing the company at roughly $140 billion. The round was described as oversubscribed, and Blue Origin CEO Dave Limp said the funding will further accelerate momentum toward high-cadence New Glenn launches and will also go toward manufacturing and deploying its planned TeraWave satellite internet service and Project Sunrise, a proposed orbital data center system.",
+      "implication": "A $140 billion valuation on Blue Origins first external round sets a market benchmark for private launch and space infrastructure companies and signals that institutional capital now treats heavy-lift space access as a credible long-term asset class.",
+      "region": "United States",
+      "urgency": "NORMAL",
+      "score": 80,
+      "source": "cnbc",
+      "link": "https://www.cnbc.com/2026/12/07/blue-origin-funding-round-valuation.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108320216-1781185086510-gettyimages-2259073045-AFP_94VL2P9.jpeg?v=1796648051&w=1920&h=1080"
+    }
+  ]
+}
