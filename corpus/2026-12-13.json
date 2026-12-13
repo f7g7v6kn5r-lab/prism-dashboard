@@ -1,0 +1,229 @@
+{
+  "date": "2026-12-13",
+  "executive_summary": "Chief of Space Operations Gen. Douglas Schiess said on December 9 that the Space Force launch picture is a concern, citing the November 15 Vulcan return-to-flight failure that lost 40 Amazon Leo satellites and the movement of six national security launches from ULA to SpaceX, and said the service is working with NASA on requirements for a third launch site; separately, Erich Hernandez-Baquero announced the new nine-portfolio acquisition structure had reached initial operating capability. The read is that national security launch is narrowing onto one provider while the timing of Falcon 9 wind-down is under discussion, so the acquisition reorganisation matters mainly as the route to funding Rocket Lab and Stokes Space; a Vulcan return to flight reclaiming those six missions would prove that wrong. Watch the Iranian 24-month ban on ships that have called at Israeli ports, effective January 1 2027: enforcement via AIS logs and satellite imagery would add Hormuz routing and insurance friction, while a ban left unenforced leaves tanker risk roughly where it is.",
+  "market_sentiment": "NEUTRAL",
+  "geopolitical_risk": "HIGH",
+  "opportunity_of_the_day": "BAE Systems was awarded a contract valued at £3.85 billion to sustain RAF Typhoons under TyTAN Next Generation, securing 1,200 UK jobs, while Germany cleared around €3 billion including €2.4 billion of Patriot GEM-T interceptors; what this means is that sustainment and interceptor replenishment are the payable exposures, provided European restocking orders keep clearing.",
+  "risk_of_the_day": "Houthi military spokesman Yahya Saree issued evacuation warnings for the King Abdullah Financial District towers in Riyadh and Jeddah port, after the Kingdom Tower strike injured at least 13 and the November 25 Ras Tanura refinery hit; the implication is that a confirmed energy-infrastructure hit would move crude and Gulf risk pricing within hours.",
+  "outlook": {
+    "space": {
+      "signal": "Watch the work with NASA on requirements for a third launch site and the discussions with SpaceX on Falcon 9 wind-down timing, which Gen. Douglas Schiess described on December 9 without attaching a date.",
+      "watch": "Third launch site requirements work with NASA",
+      "bull": "A requirement that advances would add pad and manifest room beyond Cape Canaveral and Vandenberg, favouring the emerging providers Schiess named, Rocket Lab and Stokes Space.",
+      "bear": "If no third site requirement emerges while those two ranges keep running out of room, schedule risk concentrates further on SpaceX and small-cap space names stay volatile, with LUNR down 4.66 percent at the last close."
+    },
+    "defence": {
+      "signal": "Watch the Estonia and CSG explosives project, where construction is set to begin next spring with production planned for 2028, as the test of whether allied ammunition inputs scale.",
+      "watch": "CSG Hexest explosives plant construction start, next spring",
+      "bull": "Construction starting as planned would validate the up to €176 million project, the 49 percent CSG stake and the feedstock chain behind Estonian and allied 155 mm ammunition output.",
+      "bear": "Slippage would leave allied 155 mm production reliant on existing explosive supply and put the roughly 75 jobs and the Baltic plant timeline in question."
+    },
+    "geo": {
+      "signal": "Watch the White House visit by Gadi Eisenkot, which he is expected to make after the new year, with advisers describing a path forward in Iran as a likely first order of business.",
+      "watch": "Eisenkot White House visit, after the new year",
+      "bull": "A reboot of United States and Israel relations with a track on Iran would cap Gulf risk pricing, though Rafael Grossi said the broader war has not set back the Iranian programme.",
+      "bear": "Without such a track, the Iranian Hormuz ban effective January 1 2027 and Houthi strikes on Riyadh and Ras Tanura keep shipping and energy risk elevated and sustain air defence demand."
+    }
+  },
+  "stocks": {
+    "notable_movers": "At last close LUNR fell 4.66 percent and ASTS dropped 4.09 percent, with PL also down 4.13 percent, signalling broad selling pressure across smaller new-space names likely reflecting risk-off sentiment tied to regional instability and launch-vehicle uncertainty. BA closed modestly higher at $159.87, up 1.16 percent, and RTX edged up 0.64 percent to $206.04, suggesting the last session favoured legacy primes over high-beta space plays.",
+    "sector_outlook": "European air defence procurement is set to accelerate through H1 2027 as NATO allies replenish Patriot stocks and Germany rebuilds disbanded army air defence branches, creating a sustained order pipeline for interceptor and short-range missile system suppliers."
+  },
+  "stories": [
+    {
+      "date": "2026-12-13",
+      "section": "space",
+      "headline": "Space Force eyes third launch site after Vulcan loss",
+      "context": "Chief of Space Operations Gen. Douglas Schiess told reporters at the Spacepower Conference on December 9 that the Space Forces launch picture is a concern, citing the Vulcan return-to-flight failure on November 15 that lost 40 Amazon Leo satellites and the subsequent movement of six national security launches from ULA to SpaceX. Schiess said the service is working with NASA on requirements for a third launch site, noting that Cape Canaveral and Vandenberg are running out of room, and that the service is in discussions with SpaceX about the timing of Falcon 9s wind-down as Starship matures, naming Rocket Lab and Stokes Space as emerging providers.",
+      "implication": "Concentration of national security launch capacity in a single provider while Starship is still maturing represents a structural single-point-of-failure risk that investors in alternative launch vehicles, including Rocket Lab, should treat as a near-term demand catalyst.",
+      "region": "North America",
+      "urgency": "URGENT",
+      "score": 72,
+      "source": "satnews",
+      "link": "https://satnews.com/2026/12/11/not-really-worried-yet-but-its-a-concern-schiess-on-launch-and-a-third-launch-site-study-with-nasa/",
+      "image": "https://satnews.com/wp-content/uploads/2026/12/satnews-crowded-launch-complex-1024x576.jpg"
+    },
+    {
+      "date": "2026-12-13",
+      "section": "space",
+      "headline": "Leonardo plans Avio stake rise amid Iceye bid",
+      "context": "Italian prime minister Giorgia Meloni told parliament that she supports European consolidation but opposes selling off strategic Italian companies, after Finnish firm Iceye made a 2 billion euro cash offer for Italian missile fuel and space firm Avio. State-controlled Leonardo announced its board had approved the possibility of raising its Avio stake from 18.04 percent to 29.9 percent, with the Italian government confirming the deal falls under golden power legislation protecting strategic national assets.",
+      "implication": "Italys invocation of golden power against a European acquirer signals that sovereign industrial policy will constrain cross-border defence and space consolidation in Europe even among allies, raising execution risk for any investor pricing in a smooth integration of Iceyes bid.",
+      "region": "Europe",
+      "urgency": "NORMAL",
+      "score": 62,
+      "source": "Defense News",
+      "link": "https://www.defensenews.com/industry/2026/12/11/italy-weighs-sovereignty-fallout-of-iceyes-bid-for-avio-leonardo-to-up-its-stake/",
+      "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/2026-12-10T212701Z_1_LYNXMPEMB92FX_RTROPTP_4_FRANCE-AIRSHOW.jpg"
+    },
+    {
+      "date": "2026-12-13",
+      "section": "space",
+      "headline": "Space Force seeks budget reform through acquisition test",
+      "context": "At the Spacepower Conference on December 9, Chief of Space Operations Gen. Douglas Schiess said the Space Force is working with Department of the Air Force budget officials, the Pentagon comptroller, the Office of Management and Budget and Congress to reduce the number of individual program elements in its budget, using the services reorganised acquisition structure as a test case for broader Pentagon reform. Erich Hernandez-Baquero, assistant secretary of the Air Force for space acquisition and integration, announced that the new nine-portfolio acquisition structure had reached initial operating capability, with the next reform phase expected to run through November 2027.",
+      "implication": "Greater portfolio-level acquisition authority and budget flexibility within the Space Force could shorten contracting cycles for commercial space suppliers and accelerate fielding of contested-environment capabilities if the reform model survives congressional scrutiny.",
+      "region": "North America",
+      "urgency": "NORMAL",
+      "score": 52,
+      "source": "SpaceAgenda",
+      "link": "https://spacenews.com/space-force-targets-budget-and-procurement-rules-in-next-phase-of-reforms/",
+      "image": "https://spacenews.com/wp-content/uploads/2026/12/261208-F-AT849-5349-scaled.jpg"
+    },
+    {
+      "date": "2026-12-13",
+      "section": "defence",
+      "headline": "Iran bans ships calling at Israeli ports from Hormuz",
+      "context": "Iran has announced a 24-month ban on ships that have called at Israeli ports from transiting the Strait of Hormuz, effective January 1 2027, extending the existing ban on vessels linked to Israel through origin, destination, ownership or chartering. The Persian Gulf Strait Authority, created in May to manage strait traffic, said the new measure makes prior port visits a determining factor regardless of subsequent route or ownership changes, with enforcement relying on AIS transponder logs, commercial port databases and satellite imagery.",
+      "implication": "A January 2027 enforcement date for the expanded Hormuz ban creates an immediate re-routing and insurance cost shock for any shipping operator serving Israeli ports, and materially raises the risk of confrontation between Iranian naval units and vessels attempting non-compliant transit.",
+      "region": "Middle East",
+      "urgency": "URGENT",
+      "score": 92,
+      "source": "marineinsight",
+      "link": "https://www.marineinsight.com/hormuz-ban-israeli-ports/",
+      "image": "https://www.marineinsight.com/wp-content/uploads/2026/12/Irans-ban-on-ships.png"
+    },
+    {
+      "date": "2026-12-13",
+      "section": "defence",
+      "headline": "IAEA chief says Iran war was a mistake after nuclear warning",
+      "context": "Rafael Grossi, chief of the International Atomic Energy Agency, told the New York Times that while the 12-day military campaign in 2025 was effective, the broader war beginning in February has had a negative effect on nuclear negotiations without setting back Irans programme, saying the rest has been a waste of time and a mistake. Iranian Foreign Minister Abbas Araghchi separately stated that the fatwa against nuclear weapons issued by former supreme leader Ayatollah Ali Khamenei died with him when he was killed on the first day of the war, with Grossi noting that Irans new government may be more likely than its predecessor to develop a nuclear weapon.",
+      "implication": "The IAEA chiefs assessment that the ongoing war has deepened rather than resolved Irans nuclear risk fundamentally undermines the strategic rationale for continued military operations and raises the probability of a proliferation event that would reshape regional deterrence calculations for every Gulf operator and investor.",
+      "region": "Middle East",
+      "urgency": "URGENT",
+      "score": 90,
+      "source": "newshd24",
+      "link": "https://www.24newshd.tv/12-Dec-2026/iaea-chief-calls-iran-war-mistake-waste-time",
+      "image": "https://www.24newshd.tv/digital_images/large/2026-12-12/iaea-chief-rafael-grossi-1797048925-7941.jpg"
+    },
+    {
+      "date": "2026-12-13",
+      "section": "defence",
+      "headline": "Houthis strike Riyadh and hit Ras Tanura refinery",
+      "context": "Houthi forces struck Kingdom Tower in Riyadh on Wednesday, injuring at least 13 people, two weeks after hitting the Ras Tanura oil refinery on November 25 and striking a tower housing the offices of Saudi Arabias 900 billion dollar sovereign wealth fund the day before that. Houthi drones and missiles have killed civilians, disrupted aviation and imposed significant economic costs on the kingdom, while the militia has also taken control of the Red Sea coast and targeted Saudi-linked vessels.",
+      "implication": "Sustained Houthi targeting of Saudi financial infrastructure and energy assets, combined with the declared threat to Jeddah port, signals that the economic disruption campaign is widening beyond oil facilities toward the full range of Saudi commercial and state assets, raising the risk premium for regional operators and insurers.",
+      "region": "Middle East",
+      "urgency": "URGENT",
+      "score": 88,
+      "source": "time",
+      "link": "https://time.com/article/2026/12/12/red-sea-rising-the-houthi-challenge-to-saudi-arabia-the-gulf-and-global-shipping/",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt855024cb5666f7cc/6b1c2e74bb3407ea40e1298b/Houthi_Saudi_War_Farea_Al-Muslimi_Weekend_Essay.png?branch=production&width=2400&quality=75&auto=webp&crop=16:9"
+    },
+    {
+      "date": "2026-12-13",
+      "section": "defence",
+      "headline": "Serbia probes sabotage after blast kills at least 11",
+      "context": "A series of explosions at the Prva Iskra Baric explosives factory in Baric, 18 miles from Belgrade, killed at least 11 people and injured more than 1,600 others in the early hours of Saturday, levelling the factory complex on the bank of the Sava River. Serbian Defence Minister Bratislav Gasic said authorities do not exclude any possibility, including sabotage, with the prosecutors office for organised crime investigating alongside police and the army.",
+      "implication": "A potential sabotage event at a Serbian arms manufacturing facility that exports globally would, if confirmed, signal a deliberate campaign targeting European defence industrial supply chains at a moment when NATO allies depend on Serbian ammunition output to sustain Ukraine.",
+      "region": "Europe",
+      "urgency": "URGENT",
+      "score": 83,
+      "source": "wcpo",
+      "link": "https://www.wcpo.com/world/europe/serbia-investigates-possible-sabotage-after-factory-explosions-kill-at-least-11",
+      "image": null
+    },
+    {
+      "date": "2026-12-13",
+      "section": "defence",
+      "headline": "Germany clears around 3B euros in military purchases",
+      "context": "Germanys parliamentary budget committee cleared a package of military procurement and development proposals worth around 3 billion euros, of which about 2.4 billion euros went to purchasing additional Patriot GEM-T interceptors through NATOs procurement agency, with Der Spiegel reporting the purchase would cover about 400 missiles to replenish stocks sent to Ukraine. The committee also cleared the purchase of GBU-31 precision-guided bombs, components for Germanys incoming F-35A fighters, a rail freight framework contract allowing the Bundeswehr to reserve transport capacity at short notice, and an extension of German Heron TP drone demonstration flights into late 2028.",
+      "implication": "Germanys decision to replenish Patriot stocks through NATO channels rather than bilateral purchase accelerates allied air defence inventory recovery and creates a sustained demand signal for interceptor manufacturers that extends beyond Germany to other NATO members facing similar depletion.",
+      "region": "Europe",
+      "urgency": "NORMAL",
+      "score": 78,
+      "source": "Defense News",
+      "link": "https://www.defensenews.com/global/europe/2026/12/11/german-parliament-approves-e3-billion-in-military-purchases-mostly-patriot-missiles/",
+      "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-2280243566.jpg"
+    },
+    {
+      "date": "2026-12-13",
+      "section": "defence",
+      "headline": "US 9th Fleet stands up to command nuclear submarines",
+      "context": "Chief of Naval Operations Adm. Daryl Caudle announced the establishment of the US 9th Fleet, a new numbered command headquartered in Norfolk, Virginia, to oversee the Navys strategic forces including ballistic missile submarines, E-6B Mercury aircraft and strategic communications facilities, dissolving Task Force 114 and absorbing its responsibilities. The new fleet will encompass more than 6,000 active-duty sailors operating in support of US Strategic Command, filling a gap that had made Strategic Command the only combatant command without a numbered fleet as its head maritime command-and-control component.",
+      "implication": "Standing up a dedicated numbered fleet for nuclear strategic forces formalises command authority over the sea-based deterrent at a moment when adversary nuclear signalling is intensifying, and may accelerate procurement decisions for submarine communications and E-6B successor platforms.",
+      "region": "North America",
+      "urgency": "NORMAL",
+      "score": 72,
+      "source": "Defense News",
+      "link": "https://www.defensenews.com/naval/2026/12/10/navy-stands-up-us-9th-fleet-to-oversee-ballistic-missile-submarines-nuclear-facilities/",
+      "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/uss-nebraska.jpg"
+    },
+    {
+      "date": "2026-12-13",
+      "section": "middle_east",
+      "headline": "Houthis warn Saudi targets; air defence intercepts drone",
+      "context": "Saudi Arabias air defences intercepted and destroyed a Houthi drone launched toward the western part of the kingdom, coalition spokesman Colonel Turki Al Maliki said, as Houthi military spokesman Yahya Saree issued evacuation warnings for the King Abdullah Financial District towers in Riyadh and for Jeddah port, describing both as potential military targets. The escalation follows a Houthi strike on Kingdom Tower in Riyadh that injured at least 13 people and a November 25 attack on the Ras Tanura oil refinery.",
+      "implication": "Sustained Houthi targeting of Saudi financial and energy infrastructure signals that Gulf states face an enduring air threat that is driving demand for layered short- and medium-range air defence systems across the region.",
+      "region": "Saudi Arabia",
+      "urgency": "URGENT",
+      "score": 78,
+      "source": "gulfnews",
+      "link": "https://gulfnews.com/uae/uae-residents-update-saudi-houthi-escalation-hormuz-concerns-and-dubai-travel-rush-1.500780524",
+      "image": "https://media.assettype.com/gulfnews%2F2026-12-11%2F6bfevyt2%2FHY3RlVBXwAAC-zB-1.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100"
+    },
+    {
+      "date": "2026-12-13",
+      "section": "middle_east",
+      "headline": "Trump embraces Israels new PM Eisenkot after Netanyahu split",
+      "context": "US President Donald Trump expressed confidence in Gadi Eisenkot after Eisenkot won parliamentary approval as Israels new prime minister, with Trump saying he thought Eisenkot would be excellent, and aides describing the change in Israeli leadership as a chance to reboot US-Israel relations after Trump had grown weary of Netanyahus approach. Eisenkot is expected to visit the White House after the new year, and advisers believe his more aligned interests could help move the Middle East away from constant war, with a first order of business likely being a path forward in Iran.",
+      "implication": "A recalibrated US-Israel relationship under Eisenkot could reshape the diplomatic and military framework governing US arms transfers, regional ceasefire efforts and the posture of American forces deployed in support of Israeli operations.",
+      "region": "Israel",
+      "urgency": "NORMAL",
+      "score": 70,
+      "source": "krdo",
+      "link": "https://krdo.com/politics/cnn-us-politics/2026/12/11/trump-embraces-new-israeli-leadership-after-growing-tired-of-netanyahu/",
+      "image": "https://krdo.b-cdn.net/2025/01/Untitled-design-2024-02-27T104337.412.webp"
+    },
+    {
+      "date": "2026-12-13",
+      "section": "ai_tech",
+      "headline": "Lockheed demos 30-drone swarm and Stinger replacement",
+      "context": "Lockheed Martin announced a demonstration in which a single operator directed a swarm of more than 30 small uncrewed aircraft using its Lion Swarm Autonomy software, executing autonomous search, target recognition, geolocation, tracking and strikes across five missions at Grand Sky, North Dakota. In a separate test at Dugway Proving Ground in Utah, Lockheed said its QuadStar missile, the companys candidate in the Army Next-Generation Short-Range Interceptor competition to replace the FIM-92 Stinger, completed a guided flight test combining launch, seeker lock-on verification and target engagement in a single mission.",
+      "implication": "Demonstrating single-operator control of a 30-aircraft autonomous swarm alongside a guided counter-drone interceptor test signals that Lockheed is positioning Lion and its Stinger replacement as an integrated answer to the layered drone threats reshaping land force air defence requirements.",
+      "region": "United States",
+      "urgency": "NORMAL",
+      "score": 70,
+      "source": "Defense News",
+      "link": "https://www.defensenews.com/industry/techwatch/2026/12/11/lockheed-demonstrates-drone-swarm-autonomy-guided-test-of-potential-stinger-replacement/",
+      "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/1000w_q95-88.jpg"
+    },
+    {
+      "date": "2026-12-13",
+      "section": "ai_tech",
+      "headline": "Adversary one-way attack drones more lethal than assessed",
+      "context": "New reporting reveals that at least 43 US service members were wounded in the March 1 drone strike in Kuwait that also killed six US service members, a higher figure than previously reported, underscoring the growing threat from long-range one-way attack unmanned aerial systems proliferating among Iran, Russia, China and North Korea. The piece argues that Shahed-136 variants and their derivatives have spread across the axis, augmenting traditional cruise and ballistic missile strike capacity, and calls for increased counter-UAS technology sharing among allies and partners and sustained increases in US defense spending.",
+      "implication": "Revised casualty figures from a single OWA UAS strike will accelerate US and allied investment in counter-drone detection, intercept and jamming technologies across all theatres where axis drone cooperation is documented.",
+      "region": "United States / Middle East",
+      "urgency": "NORMAL",
+      "score": 65,
+      "source": "Defense News",
+      "link": "https://www.defensenews.com/opinion/2026/12/11/adversary-drone-cooperation-expands-amid-new-higher-casualty-numbers/",
+      "image": "https://one.sightlinemg.com/wp-content/uploads/2026/08/GettyImages-2147784933.jpg.jpg"
+    },
+    {
+      "date": "2026-12-13",
+      "section": "investment",
+      "headline": "BAE wins 3.85 billion pound Typhoon sustaining deal",
+      "context": "BAE Systems was awarded a contract valued at 3.85 billion pounds to sustain the Royal Air Forces fleet of Eurofighter Typhoon jets under the TyTAN Next Generation agreement, following on from the previous decade-long TyTAN contract. The work will secure 1,200 UK defence jobs across company sites and RAF bases including Coningsby and Lossiemouth, with UK Defence Secretary West Streeting describing the Typhoons as an indispensable instrument of security at home, over NATOs eastern flank and in overseas territories.",
+      "implication": "A confirmed £3.85 billion, decade-long sustainment award underpins BAE Systems revenue visibility and signals that ECRS Mk2 radar integration will be the central modernisation axis for the RAFs Typhoon fleet through the mid-2030s.",
+      "region": "United Kingdom",
+      "urgency": "NORMAL",
+      "score": 72,
+      "source": "Defense News",
+      "link": "https://www.defensenews.com/global/europe/2026/12/10/bae-wins-10-year-3-85-billion-contract-to-sustain-uks-typhoon-fleet/",
+      "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-2262491103.jpg?w=1024"
+    },
+    {
+      "date": "2026-12-13",
+      "section": "investment",
+      "headline": "Estonia and CSG to build Baltics first RDX plant",
+      "context": "Prague-based CSG has agreed to become a strategic investor in Estonias state-run Hexest Materials, acquiring a 49 percent stake, with total project investment estimated at up to 176 million euros to build an RDX explosive production facility in the Baltic states. Construction is set to begin next spring with production planned for 2028, creating around 75 jobs and feeding Estonian and allied 155 mm artillery ammunition production.",
+      "implication": "The first Baltic RDX plant directly reduces a critical upstream bottleneck in European artillery ammunition supply chains, strengthening the regions defence industrial resilience at a point of active NATO demand.",
+      "region": "Estonia",
+      "urgency": "NORMAL",
+      "score": 65,
+      "source": "Defense News",
+      "link": "https://www.defensenews.com/global/europe/2026/12/11/estonia-selects-csg-to-build-nations-explosives-plant/",
+      "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-1241282088.jpg"
+    }
+  ]
+}
