@@ -1,0 +1,242 @@
+{
+  "date": "2026-12-17",
+  "executive_summary": "A Defense Department Inspector General report found the US military had spent nearly $47 billion on Iran war operations by the end of September, including more than $29 billion to replenish munitions; General Atomics expects to spend about $600 million to restart MQ-9A Reaper production after the loss of as many as 40 Reapers since the end of February. The read is that spending weight has rotated from new programmes towards replacing expended munitions and attrited airframes, favouring production restarts and consumables, and I am wrong if NDAA language restricting further war funding cuts replenishment rather than extending it. Watch the stalled NDAA negotiations, where Senate Majority Leader John Thune is working with the White House on language to restrict further war funding and Senator Thom Tillis confirmed senators have been told to remain in Washington through the weekend: a deal preserving replenishment funding is bullish for munitions and drone suppliers, while a cap on Iran war spending is bearish for that stream.",
+  "market_sentiment": "NEUTRAL",
+  "geopolitical_risk": "HIGH",
+  "opportunity_of_the_day": "Defense Secretary Pete Hegseth announced Drone Dominance will expand to eight categories, with counter-drone systems carrying the largest projected share at $4.9 billion in the fiscal 2027 budget request, figures that are not contracts. What this means is that counter-drone exposure is the cleanest attrition play, to be added only if appropriations follow.",
+  "risk_of_the_day": "Irans Islamic Revolutionary Guard Corps claimed missile and drone strikes on US military communications facilities at Ali al-Salem Air Base in Kuwait, according to Iranian state media, and the claims have not been independently verified. The implication is that confirmation would reopen the Iran war funding fight and move defence primes within a session.",
+  "outlook": {
+    "space": {
+      "signal": "These space stories name no dated catalyst for this week, so the standing indicator is whether the Memorandum of Understanding signed on December 16, 2026 by Seagate Space Corporation and LEAP converts into real integration of the Bighorn launch vehicle with the Gateway mobile offshore platforms.",
+      "watch": "Seagate Space and LEAP MoU converting into integration work",
+      "bull": "Visible integration work would make offshore launch a credible option for hypersonic testing, point-to-point and national security customers seeking flexibility on launch location and timing, widening the addressable market for newer vehicles.",
+      "bear": "If the arrangement stays a Memorandum of Understanding with no hardware integration, it is signalling without revenue, and private capital keeps favouring funded constellation plays such as VyomIC, which raised $11.5 million led by Rainmatter."
+    },
+    "defence": {
+      "signal": "Iran war costs of nearly $47 billion have become central to stalled NDAA negotiations, with Senate Majority Leader John Thune working with the White House on language to restrict further war funding and senators told to remain in Washington through the weekend.",
+      "watch": "NDAA war funding restriction language",
+      "bull": "An outcome that leaves the more than $29 billion munitions replenishment and $6 billion equipment replacement flows intact supports suppliers into fiscal 2027, with LMT at $578.30 lower and NOC at $544.36 lower at the last close leaving room to recover if funding holds.",
+      "bear": "Restriction language would cap the replenishment stream, strand the $4.9 billion counter-drone projection as a request rather than money, and leave General Atomics carrying the roughly $600 million Reaper restart against uncertain demand, with the NDAA line at $53.79 lower at the last close."
+    },
+    "geo": {
+      "signal": "Iraqi Prime Minister Ali al-Zaidi ordered the dissolution of the 45th, 46th and 47th Popular Mobilisation Forces brigades affiliated with Kataib Hezbollah, directing fighters to hand over weapons and report to designated military camps within 72 hours.",
+      "watch": "Kataib Hezbollah brigade compliance within the 72 hour order",
+      "bull": "Compliance would strengthen central government authority in the same week Iraq signed preliminary agreements with Chevron and ExxonMobil to develop major oilfields, lowering perceived risk on those developments.",
+      "bear": "Refusal, following the refusal to withdraw from Jurf al-Sakhar by an earlier government deadline, points to internal confrontation and a higher risk premium on Iraqi oilfield work, compounding the energy routing concerns behind Saudi memoranda with Qatar, Kuwait and Egypt."
+    }
+  },
+  "stocks": {
+    "notable_movers": "At their last close, defence primes moved broadly lower — LMT fell moderately to $578.30, NOC dropped moderately to $544.36, LHX slid moderately to $256.42, and RTX eased to $196.61 — consistent with investor concern over war cost overruns and NDAA uncertainty rather than any single contract catalyst. RKLB fell sharply to $53.79, the largest percentage decline among tracked names, while BA edged marginally higher to $150.52, the sole prime in positive territory at last close.",
+    "sector_outlook": "Defence platform and munitions suppliers with near-term delivery capacity face a structurally supportive demand environment, but fiscal pressure from nearly $47 billion in Iran war costs and unresolved NDAA language on war funding caps represents a ceiling risk on new programme authorisations through the first half of 2027."
+  },
+  "stories": [
+    {
+      "date": "2026-12-17",
+      "section": "space",
+      "headline": "US Space Command reveals Project Pericles war plan",
+      "context": "US Space Command chief Gen. Stephen Whiting revealed Project Pericles on December 9, 2026, the commands publicly acknowledged operational plan for fighting a war in and through orbit, including use of on-orbit weapons the United States acknowledged in September 2026. Whiting said the plan ties space capabilities to the joint force and goes beyond standard contingency planning, following a top US admiral confirming that China had fired a weapon from space.",
+      "implication": "The public disclosure of an offensive orbital war plan signals that the US military has moved beyond purely defensive space doctrine, raising the strategic stakes for satellite operators, allied space programmes and any adversary whose space assets now fall within a named operational framework.",
+      "region": "North America",
+      "urgency": "URGENT",
+      "score": 80,
+      "source": "thedefensepost",
+      "link": "https://thedefensepost.com/2026/12/16/project-pericles-guide/",
+      "image": "https://thedefensepost.com/wp-content/uploads/2026/12/space-command-war-plan.jpg"
+    },
+    {
+      "date": "2026-12-17",
+      "section": "space",
+      "headline": "VyomIC raises $11.5M for GPS-independent nav constellation",
+      "context": "Bengaluru-based spacetech startup VyomIC raised $11.5 million in a round led by Rainmatter, the investment arm of Zerodha, with existing investors Speciale Invest, BYT Capital and DeVC also participating, along with GVFL and angel investors. The company is developing the VyomIC Navigation Satellite System, targeting a 250-satellite low-earth-orbit constellation by 2033 with accuracy of up to 5 cm, and plans to launch its first satellite in 2027.",
+      "implication": "A privately funded, encrypted low-earth-orbit navigation alternative to GPS addresses a direct military vulnerability — signal jamming — and positions India as a potential sovereign supplier of resilient positioning, navigation and timing infrastructure at a time when GPS denial is an established tactic in active conflicts.",
+      "region": "Asia Pacific",
+      "urgency": "NORMAL",
+      "score": 55,
+      "source": "bharatfast",
+      "link": "https://bharatfast.com/english/start-up/funding/vyomic-raises-11-5-million-rainmatter/38295/",
+      "image": "https://bharatfast.com/wp-content/uploads/2026/12/featured-12.jpg"
+    },
+    {
+      "date": "2026-12-17",
+      "section": "space",
+      "headline": "Seagate Space and LEAP sign offshore launch MoU",
+      "context": "Seagate Space Corporation and LEAP signed a Memorandum of Understanding on December 16, 2026 to integrate LEAPs Bighorn launch vehicle with Seagate Spaces Gateway series of mobile offshore launch platforms, targeting hypersonic testing, point-to-point missions and national security space requirements. The agreement is intended to give government and commercial customers greater flexibility on launch location and timing by moving infrastructure offshore.",
+      "implication": "Mobile offshore launch infrastructure directly addresses the scheduling and geographic bottlenecks at traditional terrestrial ranges, and national security buyers seeking responsive, location-flexible launch capability represent a structurally growing customer base as orbital conflict planning matures.",
+      "region": "North America",
+      "urgency": "NORMAL",
+      "score": 45,
+      "source": "SpaceAgenda",
+      "link": "https://spacenews.com/seagate-space-and-leap-partner-to-expand-offshore-launch-capabilities/",
+      "image": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/04/seagate-1.png?fit=414%2C414&ssl=1"
+    },
+    {
+      "date": "2026-12-17",
+      "section": "defence",
+      "headline": "US spent nearly $47B on Iran war operations to September",
+      "context": "A Defense Department Inspector General report released earlier this month found that by the end of September the US military had spent nearly $47 billion on operations related to the Iran war, including $6 billion to replace military equipment and more than $29 billion to replenish munitions. The Iran war costs have become central to stalled NDAA negotiations, with Senate Majority Leader John Thune working with the White House on language to restrict further war funding, and Senator Thom Tillis confirming senators have been told to remain in Washington through the weekend.",
+      "implication": "Nearly $47 billion in confirmed operational spend through September, with munitions replenishment alone exceeding $29 billion, establishes the structural demand case for every guided munitions and ISR supplier in the US industrial base — but it also signals that fiscal constraint is now a real ceiling risk for new programme awards if NDAA war funding restrictions are enacted.",
+      "region": "North America",
+      "urgency": "URGENT",
+      "score": 95,
+      "source": "Defense News",
+      "link": "https://www.defensenews.com/pentagon/2026/12/16/senators-prepared-to-work-through-weekend-as-ndaa-remains-unresolved/",
+      "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/Tillis-2.jpg"
+    },
+    {
+      "date": "2026-12-17",
+      "section": "defence",
+      "headline": "General Atomics to spend $600M to restart Reaper line",
+      "context": "General Atomics expects to invest as much as $250 million to re-establish MQ-9A Reaper manufacturing at its San Diego facilities and another $350 million to restart the supply chain and production line, for a total estimated expenditure of about $600 million. The move follows the loss of as many as 40 MQ-9A Reapers since the end of February in military operations including the Iran war, accounting for about a quarter of the Air Forces total airworthy fleet.",
+      "implication": "A self-funded production restart ahead of any government order is a high-conviction bet by General Atomics that Pentagon demand is inevitable — suppliers tied to the Block 5 and planned Block 10 Reaper programme carry direct near-term revenue exposure once a formal order follows.",
+      "region": "North America",
+      "urgency": "URGENT",
+      "score": 90,
+      "source": "Defense News",
+      "link": "https://www.defensenews.com/industry/techwatch/2026/12/16/general-atomics-to-spend-around-600-million-to-resume-reaper-drone-production/",
+      "image": "https://one.sightlinemg.com/wp-content/uploads/2026/08/6404142.jpg.jpg"
+    },
+    {
+      "date": "2026-12-17",
+      "section": "defence",
+      "headline": "Hegseth expands Drone Dominance to Elite 8 categories",
+      "context": "Defense Secretary Pete Hegseth announced at the Project Agincourt Industry Day in Reston, Virginia that the Pentagons Drone Dominance programme will expand to eight categories called the Elite 8, encompassing strike drones, drone boats, ground drones and counter-drone systems. The figures are drawn from the fiscal 2027 budget request and are not contracts; counter-drone systems carry the largest projected share at $4.9 billion, followed by underwater drones at $1.4 billion and drone boats at $1.2 billion.",
+      "implication": "The Elite 8 framework signals that the Pentagon is institutionalising cross-domain autonomous systems procurement, and companies with established counter-drone and maritime autonomous capabilities are best positioned to compete for the largest projected budget lines before formal solicitations are issued.",
+      "region": "North America",
+      "urgency": "URGENT",
+      "score": 85,
+      "source": "Defense News",
+      "link": "https://www.defensenews.com/unmanned/2026/12/16/hegseths-elite-8-to-expand-pentagon-drone-dominance-program/",
+      "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/9180688.jpg"
+    },
+    {
+      "date": "2026-12-17",
+      "section": "defence",
+      "headline": "Iraq orders dissolution of three Kataib Hezbollah brigades",
+      "context": "Iraqi Prime Minister Ali al-Zaidi ordered the dissolution of the 45th, 46th and 47th brigades of the Popular Mobilisation Forces affiliated with Kataib Hezbollah, directing fighters to hand over weapons and assets and report to designated military camps within 72 hours. The order followed Kataib Hezbollahs refusal to withdraw from Jurf al-Sakhar by a government deadline, and came the same day Iraq signed preliminary agreements with Chevron and ExxonMobil to develop major oilfields.",
+      "implication": "Baghdads simultaneous move to dismantle Iran-backed armed factions and deepen economic ties with US energy majors signals a deliberate strategic pivot toward Washington, but Kataib Hezbollahs public defiance of the withdrawal deadline means the crackdown faces a live enforcement test that could trigger a security escalation inside Iraq.",
+      "region": "Middle East",
+      "urgency": "URGENT",
+      "score": 85,
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/17/baghdads-balancing-act-iraq-targets-armed-groups-courts-us-oil-giants?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6ad175ddeb-1792112093-1797469328.jpg?resize=1200%2C630&quality=80"
+    },
+    {
+      "date": "2026-12-17",
+      "section": "defence",
+      "headline": "Turkey in talks with Indonesia and Russia over S-400 transfer",
+      "context": "President Erdogan confirmed Turkey has held talks with both Indonesia and Russia over the transfer of its S-400 missile defence systems, saying Russian officials are in close consultation on how to move the matter forward. Trump told Erdogan at the G20 summit in Florida that the fighter jets Ankara wants to buy were all set to go, which Erdogan described as extremely positive, encouraging and reassuring.",
+      "implication": "Turkeys re-entry into the F-35 programme would represent one of the largest single-country additions to Lockheed Martins F-35 order book since the programme began, but the 90-day congressional certification requirement means any investor timing the revenue recognition must account for a legislative gate that remains open.",
+      "region": "Europe",
+      "urgency": "URGENT",
+      "score": 80,
+      "source": "Defense News",
+      "link": "https://www.defensenews.com/pentagon/2026/12/16/erdogan-says-turkey-in-talks-with-indonesia-russia-over-offloading-s-400/",
+      "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-1189941869.jpg"
+    },
+    {
+      "date": "2026-12-17",
+      "section": "defence",
+      "headline": "Lockheed delivers 300-kilowatt Valkyrie laser to US Army",
+      "context": "Lockheed Martin delivered its 300-kilowatt Valkyrie Indirect Fire Protection Capability-High Energy Laser prototype to the US Army on December 15, 2026, a system six times more powerful than the 50-kilowatt lasers mounted on Stryker combat vehicles. The Army scaled back its 2023 contract to a single test unit and will use Valkyries data to inform the $847 million Joint Laser Weapon System programme it is pursuing jointly with the Navy.",
+      "implication": "Delivery of the Valkyrie prototype advances the data pipeline feeding into the $847 million Joint Laser Weapon System, and Lockheed Martins position as the delivering contractor gives it a structural advantage in any follow-on competition for that joint programme.",
+      "region": "North America",
+      "urgency": "NORMAL",
+      "score": 75,
+      "source": "interestingengineering",
+      "link": "https://interestingengineering.com/military/300-kilowatt-valkyrie-laser-prototype",
+      "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Valkyrie-for-the-US-army-2.jpg"
+    },
+    {
+      "date": "2026-12-17",
+      "section": "middle_east",
+      "headline": "IRGC claims missile and drone strikes on Kuwait air base",
+      "context": "Irans Islamic Revolutionary Guard Corps claimed it targeted US military communications facilities and an uncrewed aerial vehicle control centre at the Ali al-Salem Air Base in Kuwait with missile and drone strikes, according to Iranian state media. The claims have not been independently verified, and the reported attack follows a July escalation in which the US accused Iran of violating a ceasefire and ordered renewed military strikes.",
+      "implication": "Unverified IRGC strike claims against a US base hosting UAV operations signal continued pressure on Gulf-based American infrastructure and raise insurance and operational-continuity risks for defence contractors working in the region.",
+      "region": "Kuwait",
+      "urgency": "URGENT",
+      "score": 80,
+      "source": "azernews",
+      "link": "https://www.azernews.az/region/269335.html",
+      "image": "https://www.azernews.az/media/2026/09/02/afp_20260721_c2qd8wf_v1_highres_iranusisraelwar-1-1784626905.jpg"
+    },
+    {
+      "date": "2026-12-17",
+      "section": "middle_east",
+      "headline": "Saudi Arabia accelerates Hormuz bypass energy deals",
+      "context": "Work on finalising energy and infrastructure cooperation memoranda of understanding signed by Saudi Arabia with Qatar, Kuwait and Egypt on 11 October has dramatically accelerated following a series of Houthi drone strikes on high-profile targets in the Kingdom, including the Al Faisaliah Tower and facilities linked to Saudi Aramco, according to OilPrice. The deals target regional energy integration and supply-chain resilience aimed at reducing dependence on the Strait of Hormuz for oil and gas exports.",
+      "implication": "Accelerated Gulf energy corridor deals driven by Houthi strike pressure will reshape regional infrastructure investment flows and create new opportunities for defence and logistics firms securing alternative supply routes.",
+      "region": "Saudi Arabia",
+      "urgency": "NORMAL",
+      "score": 68,
+      "source": "oilprice",
+      "link": "https://oilprice.com/Energy/Crude-Oil/Inside-Saudi-Arabias-Plan-to-Make-the-Strait-of-Hormuz-Obsolete.html",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-15_6e9zac7y1o.jpg"
+    },
+    {
+      "date": "2026-12-17",
+      "section": "middle_east",
+      "headline": "Eight nations warn over Sudan eastern border buildup",
+      "context": "Qatar, Saudi Arabia, Egypt, Turkey, Kuwait, Oman, Pakistan and Somalia issued a joint statement warning that fighting in Sudans Blue Nile state and reported military buildups along the countrys eastern border threaten regional peace and security, according to The Defense Post. The statement urged all parties to exercise restraint, reaffirmed commitment to Sudans sovereignty and territorial integrity, named no country behind the buildups and included no commitment to military action.",
+      "implication": "Gulf state engagement in the Sudan warning signals growing concern that instability on the Horn of Africa could disrupt Red Sea and Bab al-Mandeb maritime corridors critical to defence logistics and energy transit.",
+      "region": "Sudan / Horn of Africa",
+      "urgency": "NORMAL",
+      "score": 55,
+      "source": "thedefensepost",
+      "link": "https://thedefensepost.com/2026/12/16/warning-military-buildups-sudan/",
+      "image": "https://thedefensepost.com/wp-content/uploads/2023/07/Sudan-security-forces-khartoum-2020-afp.jpg"
+    },
+    {
+      "date": "2026-12-17",
+      "section": "middle_east",
+      "headline": "UN finds Russia indoctrinating children in occupied Ukraine",
+      "context": "A UN Independent International Commission of Inquiry on Ukraine study found that Russian authorities in occupied Ukrainian territories are indoctrinating 1.5 to 1.6 million children through schools and compulsory programmes including the Zarnitsa youth military training scheme, according to Kyiv Post. The report, corroborated by Ukraines Center for Countering Disinformation, describes activities including rifle disassembly and marching drills designed to prepare children to fight for Russia against Ukraine.",
+      "implication": "UN documentation of systematic militarisation of children in occupied Ukraine strengthens the legal and political case for sustained Western defence support and arms transfers to Kyiv.",
+      "region": "Ukraine",
+      "urgency": "NORMAL",
+      "score": 50,
+      "source": "kyivpost",
+      "link": "https://www.kyivpost.com/post/93135",
+      "image": "https://static.kyivpost.com/storage/2025/05/21/f18798502b20b51300d711cb29bf8dab.png?w=1200&q=90&f=jpg"
+    },
+    {
+      "date": "2026-12-17",
+      "section": "ai_tech",
+      "headline": "US Army launches autonomous overseas cargo mission",
+      "context": "The US Army and Saronic launched a 90-day autonomous maritime logistics trial, sending the crewless cargo vessel Marauder from Charleston, South Carolina, to Caribbean and Central American ports in support of US Southern Command, marking what Saronic described as the first autonomous overseas cargo mission. The Marauder can carry up to 150 metric tons over a distance of 4,100 nautical miles and completed more than 140 test runs before the operational deployment.",
+      "implication": "A validated autonomous resupply vessel operating under real-world conditions opens a credible procurement path for crewless logistics platforms across all services, reducing crew-exposure risk and long-term operating costs in contested maritime environments.",
+      "region": "United States",
+      "urgency": "NORMAL",
+      "score": 72,
+      "source": "Defense News",
+      "link": "https://www.defensenews.com/industry/techwatch/2026/12/16/army-sends-crewless-cargo-ship-on-90-day-logistics-trial/",
+      "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/Marauder-01.jpeg?w=1024"
+    },
+    {
+      "date": "2026-12-17",
+      "section": "investment",
+      "headline": "GE Aerospace to invest $350M in new Ohio engine plant",
+      "context": "GE Aerospace said it will invest nearly $350 million to build a new manufacturing facility in southwest Ohio under its Edison Works business, adding about 442,000 square feet of space for advanced military engine production, with operations expected to begin in the early 2030s. The facility will support component manufacturing and final assembly of propulsion systems for advanced combat aircraft and uncrewed platforms, bringing GE Aerospaces cumulative US manufacturing investment since becoming a standalone company in 2024 to about $2.5 billion.",
+      "implication": "A dedicated advanced-engine facility locked in now for early-2030s operations secures domestic propulsion capacity for next-generation combat and uncrewed aircraft at a time when defence procurement pipelines are expanding sharply.",
+      "region": "United States",
+      "urgency": "NORMAL",
+      "score": 75,
+      "source": "Defense News",
+      "link": "https://www.defensenews.com/industry/techwatch/2026/12/16/ge-aerospace-to-invest-nearly-350-million-to-boost-us-military-engine-production/",
+      "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/2026-12-15T162048Z_1_LYNXNPEMBE1PO_RTROPTP_4_GE-AEROSPACE-BOEING.jpg"
+    },
+    {
+      "date": "2026-12-17",
+      "section": "investment",
+      "headline": "French lawmakers call for sovereign tank programme",
+      "context": "French lawmakers Michel Criaud and Romain Tonussi presented a report to the National Assembly defence committee calling for the government to formally end the Franco-German Main Ground Combat System programme and instead develop a domestic hybrid-engine tank lighter than the Leclerc. The lawmakers estimated domestic development would cost more than 9 billion euros and would need export sales of around 800 tanks to break even, with Germanys decision to restart Leopard 2 production described as incompatible with continuing the joint project.",
+      "implication": "A French break from MGCS and pivot to a sovereign tank would redraw the European land-combat industrial map, opening procurement and export opportunities for domestic suppliers while closing off German-French joint venture revenue streams.",
+      "region": "France",
+      "urgency": "NORMAL",
+      "score": 70,
+      "source": "Defense News",
+      "link": "https://www.defensenews.com/global/europe/2026/12/16/french-lawmakers-call-to-end-tank-program-with-germany-push-for-domestic-tank/",
+      "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-2284056898.jpg"
+    }
+  ]
+}
