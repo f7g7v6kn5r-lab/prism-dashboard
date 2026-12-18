@@ -1,0 +1,242 @@
+{
+  "date": "2026-12-18",
+  "executive_summary": "The Republican-controlled House voted 216 to 205 against the $1.15T National Defense Authorization Act, raising the prospect that Congress will fail to pass the bill for the first time since 1961, while German lawmakers approved €20.7 billion in defence procurement on Wednesday, part of 93 approvals totalling €60.5 billion across 2026. The read is that budget momentum has shifted from Washington to Europe in the near term, and that US primes face timing risk on new starts rather than demand risk; I am wrong if the Act passes with troop pay increases and new construction intact. Watch the first version of Project Pericles, which Gen. Stephen Whiting said is going up the chain of command for approval with no date given: approval would firm up the case for navigation, missile warning, communications and targeting satellite demand, while a plan that stays unapproved leaves the on-orbit weapons acknowledged in September 2026 without an endorsed operational framework.",
+  "market_sentiment": "NEUTRAL",
+  "geopolitical_risk": "HIGH",
+  "opportunity_of_the_day": "German lawmakers approved €20.7 billion including €2.7 billion of satellite-based missile detection, and the EU defence fund plans €1 billion in 2027 for a railgun, lasers and hypersonic tracking, with MBDA-led Hydis selected for €100 million; what this means is that European-exposed suppliers merit accumulation while US budget authority stays blocked.",
+  "risk_of_the_day": "Amnesty International alleges US personnel sheltered in Persian Gulf hotels and office towers around the February 28 Iran war launch, with one anonymous US official calling it a war crime; the implication is that this hardens opposition to additional Iran war spending and can keep the $1.15T NDAA stalled.",
+  "outlook": {
+    "space": {
+      "signal": "Gen. Stephen Whiting said on December 9, 2026 that a first version of Project Pericles is going up the chain of command for approval, with no date given for that approval.",
+      "watch": "Approval of first Project Pericles plan version",
+      "bull": "An approved plan tying space capabilities to the joint force supports sustained procurement of navigation, missile warning, communications and targeting satellites, the kind of demand behind RKLB closing up 5.50 percent at the last close.",
+      "bear": "If the plan stays at the command level, orbital warfighting demand remains an intent rather than a funded line, and suppliers keep carrying programme timing risk."
+    },
+    "defence": {
+      "signal": "The House rejected the $1.15T National Defense Authorization Act 216 to 205, with 15 Republicans against, raising the prospect of no passage for the first time since 1961.",
+      "watch": "National Defense Authorization Act passage after 216-205 rejection",
+      "bull": "Passage unfreezes troop pay increases, new construction and new policy provisions, restoring the planning base for US primes such as LMT, which closed up 0.75 percent at the last close.",
+      "bear": "Continued failure keeps those troop pay increases, new construction and new policy provisions frozen, pushing US new starts right while NOC closed up just 0.43 percent at the last close."
+    },
+    "geo": {
+      "signal": "CSIS director Dan Rogers said the Toronto synagogue, Jewish business and US consulate shootings bear the hallmarks of Iranian tradecraft but declined to present evidence publicly, while Prime Minister Mark Carney called on Iran to cease and desist on Canadian soil.",
+      "watch": "Further Canadian public attribution of Toronto shootings",
+      "bull": "If attribution stays short of direct blame, the dispute remains diplomatic and Gulf and North American risk premia stay contained.",
+      "bear": "A formal Canadian attribution to Tehran, alongside the Eisenkot and Netanyahu clash over how imminent an Iranian threat is, widens the confrontation beyond the Gulf and raises homeland security and counter-drone demand."
+    }
+  },
+  "stocks": {
+    "notable_movers": "RKLB surged 5.50 percent at its last close to $56.75 and ASTS led the session with a 12.77 percent gain to $25.96, with LUNR also advancing 8.70 percent to $9.37, signalling that new-space and satellite connectivity names drew buyers while legacy primes moved modestly — LMT added 0.75 percent to $582.65 and NOC gained 0.43 percent to $546.71, leaving RTX roughly flat at $196.59. The divergence between new-space momentum and flat prime performance reflects investor uncertainty about near-term US defence budget clarity following the NDAA vote, with capital rotating toward platforms less dependent on annual authorisation cycles.",
+    "sector_outlook": "European defence procurement is accelerating into a structural multi-year upcycle, with Germany alone authorising €60.5 billion ($64.74 billion) in contracts across 2026, creating durable order pipelines for Leopard, Taurus and EuroPULS suppliers even as US legislative gridlock clouds the domestic spend horizon."
+  },
+  "stories": [
+    {
+      "date": "2026-12-18",
+      "section": "space",
+      "headline": "US Space Command reveals Project Pericles war plan",
+      "context": "US Space Command chief Gen. Stephen Whiting revealed Project Pericles on December 9, 2026, describing it as the commands operational plan for fighting a war in and through orbit, including use of on-orbit weapons the United States acknowledged in September 2026. Whiting said the plan ties space capabilities to the joint force and goes beyond standard contingency planning, preparing options for a future space fight involving navigation, missile warning, communications and targeting satellites. A first version of the plan is going up the chain of command for approval and will be updated as US and adversary capabilities change.",
+      "implication": "The public disclosure of an offensive orbital war plan signals that US Space Command now treats space as an active warfighting domain rather than a purely defensive one, raising the threshold for adversary space activities and increasing demand for resilient satellite architectures and counter-space monitoring tools.",
+      "region": "North America",
+      "urgency": "URGENT",
+      "score": 75,
+      "source": "thedefensepost",
+      "link": "https://thedefensepost.com/2026/12/16/project-pericles-guide/",
+      "image": "https://thedefensepost.com/wp-content/uploads/2026/12/space-command-war-plan.jpg"
+    },
+    {
+      "date": "2026-12-18",
+      "section": "space",
+      "headline": "FCC approves SpaceX plan for one million Starmind satellites",
+      "context": "The Federal Communications Commission has approved a SpaceX plan to launch approximately one million satellites for a constellation called Starmind, which would be added to the existing Starlink network of around 11,000 satellites. The American Astronomical Society said it was disheartened and dismayed by the decision, warning that the constellation would undermine astronomers ability to study the night sky and raise atmospheric pollution risks from launches and reentries.",
+      "implication": "If the Starmind authorisation survives regulatory and legal challenge, SpaceX would control the vast majority of active satellites in orbit, compressing spectrum and orbital slot access for every competing constellation operator and government customer.",
+      "region": "North America",
+      "urgency": "URGENT",
+      "score": 72,
+      "source": "opednews",
+      "link": "https://www.opednews.com/articles/Federal-Communications-Com-Elon-Musk-261216-814.html",
+      "image": null
+    },
+    {
+      "date": "2026-12-18",
+      "section": "space",
+      "headline": "Moog selected to supply thrusters for NASAs SkyFall Mars mission",
+      "context": "NASAs Jet Propulsion Laboratory has selected Moog Inc. to design, manufacture, test and deliver Reaction Control System thrusters for the SkyFall Mars mission, which will deploy a fleet of three advanced aerial scouts to map hidden ice, study Martian weather and identify safe landing zones. Under the contract, Moog will deliver eight integrated chemical propulsion thrusters for the missions Cruise Stage, drawing on heritage from the Soil Moisture Active Passive and Mars 2020 programmes.",
+      "implication": "The SkyFall selection extends Moogs position as a critical monopropellant propulsion supplier for NASA deep-space missions, reinforcing its role in the emerging Mars surface access supply chain ahead of human exploration.",
+      "region": "North America",
+      "urgency": "NORMAL",
+      "score": 60,
+      "source": "SpaceAgenda",
+      "link": "https://spacenews.com/moog-to-provide-cruise-stage-thrusters-for-nasas-skyfall-mars-mission/",
+      "image": "https://spacenews.com/wp-content/uploads/2025/03/moog-square.png"
+    },
+    {
+      "date": "2026-12-18",
+      "section": "space",
+      "headline": "Lore Space raises $10M for Mars telecom probe",
+      "context": "Lore Space, a US- and France-based startup founded by a SpaceX veteran, has raised $10 million in pre-seed funding for its first mission, Mars One, which aims to send a telecommunications spacecraft to orbit Mars as early as 2028. Chief Executive Lauren Lyons has committed the company to not bidding on defence-related projects or accepting defence sector funding, bucking a trend of commercial space firms pivoting to national security programmes.",
+      "implication": "Lore Spaces explicit refusal of defence capital narrows its funding runway compared with rivals but positions it as a pure-play civilian planetary science investment at a time when NASA science budgets face pressure, making it a differentiator for non-defence-aligned institutional investors.",
+      "region": "North America",
+      "urgency": "NORMAL",
+      "score": 50,
+      "source": "latimes",
+      "link": "https://www.latimes.com/business/story/2026-12-16/this-spacex-veteran-wants-to-send-probes-to-mars-wont-take-defense-cash",
+      "image": null
+    },
+    {
+      "date": "2026-12-18",
+      "section": "space",
+      "headline": "Spirit Electronics and ForwardEdge ASIC align on domestic chip supply",
+      "context": "Spirit Electronics has announced a strategic collaboration with ForwardEdge ASIC to expand its domestic semiconductor ecosystem, adding ASIC design, semiconductor intellectual property, system-on-chip development and chiplet integration to Spirits existing vertically integrated offering for aerospace, defence and government customers. The collaboration is designed to allow customers to coordinate custom silicon development, foundry engagement, advanced packaging, assembly, testing and lifecycle management within a single domestic supply chain.",
+      "implication": "Strengthening domestic semiconductor design and manufacturing capacity for space and defence applications reduces single-point supply chain risk and positions both firms to benefit from continued US government preference for onshore microelectronics sourcing.",
+      "region": "North America",
+      "urgency": "NORMAL",
+      "score": 45,
+      "source": "SpaceAgenda",
+      "link": "https://spacenews.com/spirit-electronics-aligns-with-forwardedge-asic-to-strengthen-its-domestic-semiconductor-ecosystem/",
+      "image": "https://i0.wp.com/spacenews.com/wp-content/uploads/2025/04/spirit-electronics-square.png?fit=1903%2C1902&ssl=1"
+    },
+    {
+      "date": "2026-12-18",
+      "section": "defence",
+      "headline": "US House rejects $1.15T NDAA, risking 65-year record",
+      "context": "The Republican-controlled House voted 216 to 205 against the National Defense Authorization Act, raising the prospect that Congress will fail to pass the bill for the first time since 1961, after 65 consecutive years of passage. Democrats opposed additional spending on the Iran war, which President Trump began on February 28 without seeking congressional authorisation, while 15 Republicans also voted against; failure would freeze troop pay increases, new construction and new policy provisions.",
+      "implication": "A sustained NDAA failure would materially delay new US defence programme starts and policy provisions, increasing near-term uncertainty for prime contractors dependent on authorisation-linked contracting authority and creating a funding vacuum at an already stressed readiness juncture.",
+      "region": "North America",
+      "urgency": "BREAKING",
+      "score": 95,
+      "source": "Defense News",
+      "link": "https://www.defensenews.com/news/pentagon-congress/2026/12/17/us-house-rejects-defense-policy-bill-raising-concern-it-may-fail-for-the-first-time/",
+      "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/2026-12-17T105238Z_3_LYNXNPEMBF2C8_RTROPTP_4_USA-CONGRESS.jpg"
+    },
+    {
+      "date": "2026-12-18",
+      "section": "defence",
+      "headline": "GAO finds most US aircraft types missed readiness goals",
+      "context": "A Government Accountability Office study of 53 manned and unmanned aircraft types between 2016 and 2025 found that more than three-quarters never achieved their desired mission-capable rate, with 96 percent missing their annual goal for more than half the decade. The F-22 achieved a mission-capable rate slightly below 32 percent against a goal of 75 percent in fiscal year 2025, while maintenance costs rose 9 percent and operating and support costs rose 6 percent even as flying hours fell 14 percent.",
+      "implication": "Systemic readiness failure across the US fleet — compounded now by the NDAA stall — sharpens the investment case for sustainment, maintenance and logistics technology providers whose revenues are driven by repair throughput rather than new-start procurement.",
+      "region": "North America",
+      "urgency": "URGENT",
+      "score": 90,
+      "source": "Defense News",
+      "link": "https://www.defensenews.com/pentagon/2026/12/17/77-of-us-military-aircraft-types-have-flunked-mission-readiness-goal-gao-finds/",
+      "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/10126716.jpg"
+    },
+    {
+      "date": "2026-12-18",
+      "section": "defence",
+      "headline": "Germany approves €20.7B in defence procurement",
+      "context": "German lawmakers approved €20.7 billion in defence procurement on Wednesday, including the initial purchase of the Taurus NEO long-range cruise missile, 75 additional Leopard 2 A8 tanks, new VIP transport aircraft and satellite-based missile detection worth €2.7 billion. Across all of 2026, Germanys Ministry of Defense tallied 93 large military expenditure approvals totalling €60.5 billion in authorised contracts, with the EuroPULS/MARS 3 mobile rocket launcher programme receiving just under €6.4 billion and an initial purchase of rockets from Israel approved for an additional €1 billion.",
+      "implication": "Germanys €60.5 billion ($64.74 billion) full-year authorisation volume establishes it as the dominant European procurement driver in 2026, creating durable multi-year order backlogs for Taurus, Leopard and rocket system suppliers that benefit from the euro-denominated spend regardless of US budget uncertainty.",
+      "region": "Europe",
+      "urgency": "URGENT",
+      "score": 88,
+      "source": "Defense News",
+      "link": "https://www.defensenews.com/global/europe/2026/12/17/germany-goes-on-year-end-e20-billion-military-shopping-spree-new-taurus-missile-and-more-leopard-tanks/",
+      "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-2299606946.jpg"
+    },
+    {
+      "date": "2026-12-18",
+      "section": "defence",
+      "headline": "EU defence fund to allocate €1B in 2027 for railgun and lasers",
+      "context": "The European Unions flagship defence research and development fund plans to allocate €1 billion in 2027 across 29 collaborative topics including an electromagnetic railgun, high-power laser weapons and tracking technology to counter hypersonic missiles, with information superiority and naval combat receiving significant shares. Separately, the European Commission selected the MBDA-led Hydis consortium for €100 million in European Defence Fund funding to continue work on a sovereign European hypersonic interceptor, beating the Hydef proposal led by Spains Sistemas de Misiles.",
+      "implication": "The allocation of dedicated European Defence Fund budget to railgun, laser and hypersonic interceptor programmes signals that the EU is building a sovereign advanced-weapons development pipeline that is structurally independent of US technology transfer, expanding the addressable market for European directed-energy and hypersonic defence suppliers.",
+      "region": "Europe",
+      "urgency": "URGENT",
+      "score": 82,
+      "source": "Defense News",
+      "link": "https://www.defensenews.com/global/europe/2026/12/17/eu-defense-rd-fund-to-cover-railgun-lasers-and-drone-swarms-in-2027/",
+      "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-2298941433.jpg"
+    },
+    {
+      "date": "2026-12-18",
+      "section": "defence",
+      "headline": "Iraq seizes six Iranian Hadid-110 jet drones in border province",
+      "context": "Iraqs Counter-Terrorism Service seized six Iranian-made Hadid-110 drones equipped with jet engines in Al Muthana province, which shares a desert border with Saudi Arabia, in an operation the Security Media Cell said was based on precise intelligence. The Hadid-110, also known as Dalahu, is an IRGC one-way attack drone unveiled in 2025 that flies at more than 500 kilometres per hour and is designed to reduce air defence reaction time by its speed and low-profile design.",
+      "implication": "The seizure of Hadid-110 drones in a province bordering Saudi Arabia confirms that Iranian jet-powered attack drone logistics extend deep into Iraqi territory, raising the sensor and intercept requirement for Gulf air defence operators who must now account for a threat travelling at nearly three times the speed of Shahed-136 propeller drones.",
+      "region": "Middle East",
+      "urgency": "URGENT",
+      "score": 78,
+      "source": "gulf_insider",
+      "link": "https://www.gulf-insider.com/iraqs-counter-terrorism-service-seizes-six/",
+      "image": "https://www.gulf-insider.com/wp-content/uploads/2026/12/LZAPDEYBZNBF3BLL2K4GPHB64A.jpeg"
+    },
+    {
+      "date": "2026-12-18",
+      "section": "defence",
+      "headline": "Amnesty report alleges US military used civilians as human shields",
+      "context": "An Amnesty International investigation found that just before or immediately after the US launched the Iran war on February 28, thousands of military personnel were relocated from bases and an unknown but significant number were sheltered in hotels and office towers across the Persian Gulf, exposing civilians to heightened risk of attack. The strategy, described by one US officer as hiding among the clutter, is characterised in the report as likely a violation of the laws of war, with one anonymous US official calling it a war crime.",
+      "implication": "If the hiding among the clutter doctrine is confirmed and subjected to congressional or international legal scrutiny, it would generate sustained political and legal pressure on the Pentagon and could restrict future force-protection options in densely populated Gulf host nations, affecting basing agreements and operational planning for the region.",
+      "region": "Middle East",
+      "urgency": "URGENT",
+      "score": 75,
+      "source": "theintercept",
+      "link": "https://theintercept.com/2026/12/16/iran-us-military-civilian-human-shields/",
+      "image": "https://theintercept.com/wp-content/uploads/2026/12/AP26073374600937-e1797377801992.jpg?fit=6000%2C3000&w=1200&h=800"
+    },
+    {
+      "date": "2026-12-18",
+      "section": "middle_east",
+      "headline": "Eisenkot and Netanyahu clash over Iran strike threat",
+      "context": "Israeli Prime Minister Gadi Eisenkot and opposition leader Benjamin Netanyahu are publicly clashing over how imminent a threat Iran poses to Israel, with Netanyahu, former defence minister Israel Katz and anonymous leaks from previous cabinet meetings criticising the new government for not attacking Tehran, according to the Jerusalem Post. The Post reports a complex picture in which it remains unclear whether Netanyahu was ready to attack at multiple points or was projecting readiness to extract concessions from Iran.",
+      "implication": "Persistent internal Israeli debate over a potential Iran strike keeps regional escalation risk elevated and complicates US-led diplomatic efforts to stabilise the theatre.",
+      "region": "Israel",
+      "urgency": "URGENT",
+      "score": 72,
+      "source": "jpost",
+      "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918437",
+      "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/746155"
+    },
+    {
+      "date": "2026-12-18",
+      "section": "middle_east",
+      "headline": "Canada spy chief suggests Iran link to Toronto shootings",
+      "context": "Canadian Security Intelligence Service director Dan Rogers said drive-by shootings targeting Toronto synagogues, Jewish-owned businesses and the US consulate bear the hallmarks of Iranian tradecraft, but stopped short of directly blaming Tehran and declined to present evidence publicly, citing operational security. Prime Minister Mark Carney went further, calling on Iran to cease and desist any operations on Canadian soil and pledging to hold the Iranian government accountable.",
+      "implication": "Alleged Iranian-linked attacks on Western soil raise the prospect of expanded sanctions or intelligence-sharing responses that could affect defence cooperation posture across allied nations.",
+      "region": "Canada / Iran",
+      "urgency": "URGENT",
+      "score": 65,
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/18/canada-suggests-iran-link-to-toronto-shootings-offers-few-details?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/06/AFP__20260310__A2P94U8__v1__HighRes__ShotsFiredAtUsConsulateInToronto-1781193640.jpg?resize=1920%2C1440"
+    },
+    {
+      "date": "2026-12-18",
+      "section": "middle_east",
+      "headline": "Russia drone strike destroys Ukrainian maritime museum",
+      "context": "Russian drone strikes on December 13 destroyed the Muzei Sudnoplavstva, a maritime museum in Zaporizhzhia holding 18th-century Cossack ships, according to the Ukrainian culture ministry. A spokesperson for the Russian defence ministry told the BBC that military targets in Zaporizhzhia were enemy positions, while the National Maritime Historical Society said the museum was struck five times in a coordinated attack on a civilian building of no military importance.",
+      "implication": "Repeated strikes on Ukrainian cultural and civilian infrastructure in Zaporizhzhia signal continued Russian escalation in a contested region, sustaining pressure on Western defence support commitments.",
+      "region": "Ukraine",
+      "urgency": "NORMAL",
+      "score": 55,
+      "source": "artnews",
+      "link": "https://www.artnews.com/art-news/news/russia-strikes-ukrainian-maritime-museum-destroying-ships-1234810966/",
+      "image": "https://www.artnews.com/wp-content/uploads/2026/12/GettyImages-1253582763.jpg?w=1024"
+    },
+    {
+      "date": "2026-12-18",
+      "section": "ai_tech",
+      "headline": "Cohere launches secure AI coding platform for governments",
+      "context": "Toronto-based Cohere has launched North Code, an autonomous AI coding platform featuring centralized governance, optional security review of code changes and model-agnostic architecture, targeting governments, regulated entities and large corporations that cannot send proprietary code to a third-party cloud. The platform competes with Anthropics Claude Code and OpenAIs Codex but is positioned as the highest-security option for clients with strict data sovereignty requirements, with its AI code review capability based on technology developed by UK startup Cubic, which Cohere acquired last month.",
+      "implication": "A defence- and government-grade AI coding platform that keeps sensitive code on-premise addresses a significant adoption barrier for military software modernisation programmes that require source-code confidentiality.",
+      "region": "Canada",
+      "urgency": "NORMAL",
+      "score": 55,
+      "source": "theglobeandmail",
+      "link": "https://www.theglobeandmail.com/business/technology/article-cohere-launches-ai-coding-platform-into-crowded-market-aimed-at/",
+      "image": "https://www.theglobeandmail.com/resizer/v2/S4VHA7UEHVE7RBHVXOML77VBNE.jpg?auth=48c495c7fe026f812d7c59989bec320d2f5dda71085f5fc2a0eb9cd930963970&width=1200&height=800&quality=80&smart=true"
+    },
+    {
+      "date": "2026-12-18",
+      "section": "ai_tech",
+      "headline": "Canada PM warns AI cyberattacks could shut cities",
+      "context": "Canadian Prime Minister Mark Carney warned in a public interview that cyberattacks leveraging artificial intelligence could shut down urban centres and networks for extended periods, framing the governments recent public guidance on emergency cash and digital preparedness as standard but increasingly relevant planning for AI-enabled threats. Carney said both individuals and government institutions must bolster resilience against such scenarios, and noted that building international cooperation is part of his governments preparation strategy.",
+      "implication": "A sitting head of government publicly framing AI-enabled cyber as a city-level infrastructure threat raises the political salience of cyber defence investment and could accelerate allied government procurement of resilient critical-systems protection.",
+      "region": "Canada",
+      "urgency": "NORMAL",
+      "score": 50,
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/17/canadas-prime-minister-mark-carney-urges-preparedness-for-ai-cyberattacks?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2458fe-1797544190.jpg?resize=1920%2C1440"
+    }
+  ]
+}
