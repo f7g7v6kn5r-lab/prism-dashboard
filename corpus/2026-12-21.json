@@ -1,0 +1,229 @@
+{
+  "date": "2026-12-21",
+  "executive_summary": "The US Senate approved three AI chip export control bills with no objections amid a congressional investigation into how Nvidia chips reached China, with the House of Representatives expected to approve similar legislation on Monday; separately, on 19 December 2026 the China-led World Artificial Intelligence Cooperation Organization began operations in Shanghai with 38 founding member states. The read is that chip controls and Chinese-led institution building are now two halves of one bloc split, which narrows addressable compute markets for US suppliers while Beijing accumulates members and standards; I am wrong if the House legislation stalls or lands materially narrower than the Senate text. Watch the House vote on similar legislation on Monday: passage would confirm durable bipartisan tightening of advanced chip exports, while delay or dilution would signal the tightening is losing momentum.",
+  "market_sentiment": "BULLISH",
+  "geopolitical_risk": "HIGH",
+  "opportunity_of_the_day": "L3Harris broke ground on a more than $1 billion solid rocket motor campus expansion, and RTX subcontracted General Motors defense unit for Tomahawk components under a seven-year $22.9 billion Raytheon contract. What this means is that munitions capacity is the cleanest long here, conditional on Congress delivering the fiscal 2027 NDAA.",
+  "risk_of_the_day": "US intelligence blames Russias GRU for the explosions at the Prva Iskra-Namenska Proizvodnja plant in Baric, Serbia, the New York Times reported citing unnamed American officials. The implication is that European munitions sites now carry a sabotage premium that can remove capacity overnight, and propellant and motor suppliers could reprice within days.",
+  "outlook": {
+    "space": {
+      "signal": "The House of Representatives is expected to approve legislation similar to the three Senate-passed export control bills on Monday, following the Chip Security Act, the AI Overwatch Act and the MATCH Act clearing the Senate with wide bipartisan support.",
+      "watch": "House vote on AI chip export bills, Monday",
+      "bull": "Passage would lock in a tracking and export regime that favours domestic and allied compute supply chains, and validates sovereign alternatives such as the Netrasemi 12 nm edge-AI processor validated in India, where a Japanese automotive supplier is building a driver-monitoring system targeted for production at the end of 2027.",
+      "bear": "Delay or a materially narrower House text would leave enforcement resting on existing restrictions that the congressional investigation says Nvidia chips already crossed, and would strengthen the pull of the 38-member World Artificial Intelligence Cooperation Organization as the alternative venue."
+    },
+    "defence": {
+      "signal": "Congress has not finalised the fiscal 2027 National Defense Authorization Act, with Under Secretary of War for Acquisition and Sustainment Michael Duffey describing himself as optimistic that Congress would deliver it, and the stories give no date for completion.",
+      "watch": "Fiscal 2027 NDAA finalisation in Congress",
+      "bull": "Delivery of the NDAA underwrites the capacity wave already visible in the more than $1 billion L3Harris solid rocket motor campus, the Javelin propulsion facility due to be fully running in the first half of 2027, and the $1.2 billion Fincantieri McClung-class contract with options taking it above $2 billion.",
+      "bear": "Continued failure to finalise leaves large expansions funded against expectation rather than obligation, and the gap between a $22.9 billion seven-year Tomahawk contract and actual obligations becomes the number that matters for cash conversion."
+    },
+    "geo": {
+      "signal": "The State Department has formally notified Congress of 13 proposed arms sales worth $7.775 billion to Israel, the United Arab Emirates, El Salvador and Georgia, with incoming House Foreign Affairs Committee chairman Gregory Meeks condemning the notification and Senator Jeanne Shaheen calling it premature and urging reversal.",
+      "watch": "Congressional response to $7.775B arms sales notification",
+      "bull": "If the proposed transfers proceed, the $3.2 billion Boeing precision-guided munitions agreement, the $2.8 billion munitions package and around $1 billion of interceptors convert political notification into order flow for missile and interceptor lines.",
+      "bear": "Sustained congressional resistance would slow US-origin transfers and push demand toward European routes such as the $1.9 billion Raytheon truck-mounted Patriot contract for Germany and the $4 billion Diehl Defence deal with Elbit Systems inside the $22.16 billion German package."
+    }
+  },
+  "stocks": {
+    "notable_movers": "At their last close, defence primes moved higher across the board, with Rocket Lab leading at a gain of 5.60 percent and Lockheed Martin rising 3.18 percent, moves that reflect investor confidence in sustained government demand for both launch and air-defence systems. BlackSky and Intuitive Machines posted the sharpest gains in the new-space segment at 15.49 percent and 15.28 percent respectively, signalling that investors are pricing in expanded intelligence, surveillance and reconnaissance contracts in a prolonged conflict environment.",
+    "sector_outlook": "Sustained Middle East hostilities and a stalled US defence bill create a bifurcated sector posture for Q1 2027, favouring primes with long-cycle production contracts already in place over smaller vendors whose longer-term awards depend on NDAA authorities Congress has not yet granted."
+  },
+  "stories": [
+    {
+      "date": "2026-12-21",
+      "section": "space",
+      "headline": "China launches WAICO with 38 nations to rival US AI",
+      "context": "The China-led World Artificial Intelligence Cooperation Organization formally began operations in Shanghai on 19 December 2026 with 38 founding member states, after its founding agreement was first signed on 16 July 2026 by 29 countries before nine more joined. Chinese Foreign Minister Wang Yi pledged full support from Beijing at the first plenary session, framing the body as a complement to UN mechanisms and describing it as the first intergovernmental body dedicated specifically to artificial intelligence.",
+      "implication": "A standing intergovernmental AI institution headquartered in Shanghai and oriented toward the Global South gives Beijing a durable institutional platform to shape AI governance standards and procurement norms in markets where US export controls are now tightening, directly threatening the technology-access assumptions underpinning Western defence AI programmes.",
+      "region": "Asia-Pacific",
+      "urgency": "URGENT",
+      "score": 72,
+      "source": "telesurenglish_net",
+      "link": "https://www.telesurenglish.net/china-ai-cooperation-organization/",
+      "image": null
+    },
+    {
+      "date": "2026-12-21",
+      "section": "space",
+      "headline": "Senate passes AI chip export control bills",
+      "context": "The US Senate approved three export control bills during an overnight session, with wide bipartisan support and no objections, targeting the flow of advanced AI chips to foreign adversaries amid a congressional investigation into how Nvidia chips reached China despite existing US restrictions. The Chip Security Act, the AI Overwatch Act and the MATCH Act each address different aspects of chip tracking and export restrictions, with Senator Elizabeth Warren describing the passage as a critical step and Senate Democratic Leader Chuck Schumer saying the legislation was aimed in particular at Nvidia. The House of Representatives is expected to approve similar legislation on Monday.",
+      "implication": "If the House passes companion legislation, defence and space programmes dependent on commercially sourced advanced semiconductors will face a tighter domestic supply chain governed by new location-verification tracking requirements, raising procurement costs and timelines for any operator using exported chips.",
+      "region": "North America",
+      "urgency": "URGENT",
+      "score": 70,
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-16T223020Z_1918226891_RC2UCZ9WTK05_RTRMADP_3_NVIDIA-CEO-LUTNICK-CHINA-1797813528.jpg?resize=1920%2C1440"
+    },
+    {
+      "date": "2026-12-21",
+      "section": "space",
+      "headline": "Netrasemi validates 12 nm edge-AI chip in India",
+      "context": "Indian semiconductor startup Netrasemi successfully validated its indigenously designed 12 nm artificial intelligence processor, with the development highlighted by Indias Ministry of Electronics and Information Technology on 19 December 2026 at the launch of the Design Pillar under Semicon 2.0. The processor is designed to execute AI-based video analytics and intelligent monitoring applications directly on devices without continuous cloud dependence, with evaluation kits made available to customers. A Japanese automotive technology supplier is developing a driver-monitoring system based on the processor, with production targeted for the end of 2027.",
+      "implication": "A validated domestic 12 nm edge-AI processor gives Indias defence and surveillance procurement programmes a credible indigenous alternative to imported chips at a moment when US export controls are tightening and self-reliance in semiconductors is a stated government priority.",
+      "region": "South Asia",
+      "urgency": "NORMAL",
+      "score": 45,
+      "source": "dharmakshethra",
+      "link": "https://dharmakshethra.com/netrasemi-advances-indigenous-12-nm-edge-ai-semiconductor/",
+      "image": "https://dharmakshethra.com/wp-content/uploads/2026/09/Netrasemi.webp"
+    },
+    {
+      "date": "2026-12-21",
+      "section": "defence",
+      "headline": "US proposes $7.775B arms sales to four countries",
+      "context": "The US State Department formally notified Congress of 13 proposed arms sales worth a combined $7.775 billion to Israel, the United Arab Emirates, El Salvador and Georgia, with nearly $7 billion of the package earmarked for Israel. Representative Gregory Meeks, incoming chairman of the House Foreign Affairs Committee, condemned the notification, while Senator Jeanne Shaheen described it as premature and urged the administration to reverse course. The proposed transfers include a $2.8 billion munitions package, a separate $3.2 billion agreement with Boeing for precision-guided munitions and around $1 billion worth of interceptor missiles for Israels missile defence systems.",
+      "implication": "The notification locks in a substantial replenishment pipeline for Israeli military stockpiles and an adjacent small-arms package for the UAE, sustaining near-term revenue prospects for US primes supplying large-warhead munitions at a moment when congressional oversight is sharpening rather than receding.",
+      "region": "Middle East",
+      "urgency": "URGENT",
+      "score": 85,
+      "source": "hindustantimes",
+      "link": "https://www.hindustantimes.com/world-news/trump-advances-usd-7-billion-israel-arms-sale-ahead-of-meeting-with-new-pm-gadi-eisenkot-despite-democrat-objections-101797744908574.html",
+      "image": null
+    },
+    {
+      "date": "2026-12-21",
+      "section": "defence",
+      "headline": "US intelligence blames Russia GRU for Serbia plant blast",
+      "context": "US intelligence has blamed Russias GRU military intelligence directorate for the explosions at the Prva Iskra-Namenska Proizvodnja explosives plant in Baric, Serbia, which killed people and destroyed hundreds of homes, according to the New York Times citing unnamed American officials and an allied intelligence official. Serbia is seeking international help with the investigation and has not ruled out sabotage, with prosecutors having entered the charred site for the first time after the blasts. The CIA and the Office of the Director of National Intelligence did not immediately respond to a request for comment, and Kremlin spokesman Dmitry Peskov could not be reached.",
+      "implication": "If the GRU attribution holds, the Prva Iskra attack represents a confirmed act of sabotage against a European explosives supply chain, validating warnings from Western security agencies about deliberate targeting of defence manufacturers and raising insurance and security costs for every remaining European TNT and munitions producer.",
+      "region": "Europe",
+      "urgency": "URGENT",
+      "score": 80,
+      "source": "yahoo",
+      "link": "https://uk.news.yahoo.com/us-intelligence-claims-russia-behind-094507040.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/33dee59258790c112d4e287622229fa6712edc0809182d5cf3f7c1cda2fa2eb7/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_independent_577%2F1bb93bb2e5c1b0febebaea85395ad22f.jpg"
+    },
+    {
+      "date": "2026-12-21",
+      "section": "defence",
+      "headline": "Germany signs $1.9B Patriot truck-mount deal with Raytheon",
+      "context": "RTXs Raytheon was awarded a contract valued at $1.9 billion to manufacture truck-mounted Patriot air and missile defence systems for Germany, upgrading existing interceptors with next-generation sensors and launch capabilities to improve mobility against drone threats, with Raytheon citing lessons from drone warfare in Ukraine as influencing the design. Concurrently, German defence firm Diehl Defence announced a $4 billion deal with Israels Elbit Systems to produce rocket artillery munitions for the Bundeswehr, with Diehl aiming to build a network of manufacturing sites in Germany for the EXTRA precision rocket. Both contracts are part of a broader $22.16 billion German defence spending package aimed at transforming the Bundeswehr by 2039.",
+      "implication": "Two simultaneous German contracts totalling $5.9 billion in a single week confirm that Bundeswehr modernisation is now translating into funded hardware programmes at scale, creating durable backlog for Raytheon and Elbit and signalling to European peers that truck-mobile air defence and precision rocket artillery are the near-term procurement priorities.",
+      "region": "Europe",
+      "urgency": "NORMAL",
+      "score": 78,
+      "source": "Defense News",
+      "link": "https://www.defensenews.com/industry/techwatch/2026/12/18/germany-rtxs-raytheon-ink-1-9-billion-deal-for-patriot-fire-units/",
+      "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/Patriot-Germany.jpg"
+    },
+    {
+      "date": "2026-12-21",
+      "section": "defence",
+      "headline": "L3Harris breaks ground on $1B rocket motor campus",
+      "context": "L3Harris Technologies broke ground on a more than $1 billion expansion of its solid rocket motor campus in Orange County, Virginia, a project the company says will triple manufacturing of critical defence munitions and create more than 350 jobs. The company also announced the opening of a new Javelin propulsion facility that, once fully running in the first half of 2027, will be able to produce a Javelin missile motor every 14 minutes using automation that cuts build time by 50 percent. The groundbreaking came as Congress struggled to finalise the fiscal 2027 National Defense Authorization Act, with Under Secretary of War for Acquisition and Sustainment Michael Duffey describing himself as optimistic that Congress would deliver the NDAA.",
+      "implication": "Tripling solid rocket motor capacity positions L3Harris as a critical chokepoint supplier for US munitions replenishment at a moment when stockpile depletion from the Iran conflict and Ukraine support is accelerating, but the NDAA stall creates a near-term authority gap that could delay the contracts needed to fully load the new capacity.",
+      "region": "North America",
+      "urgency": "NORMAL",
+      "score": 73,
+      "source": "Defense News",
+      "link": "https://www.defensenews.com/econ/2026/12/18/l3harris-breaks-ground-on-1b-rocket-motor-campus-as-defense-bill-stalls/",
+      "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/Virginia-VAPF_Dec26_1220.jpg"
+    },
+    {
+      "date": "2026-12-21",
+      "section": "defence",
+      "headline": "RTX awards GM subcontract for Tomahawk components",
+      "context": "RTX awarded General Motors defense unit a subcontract to build components for Tomahawk cruise missiles, supporting a seven-year $22.9 billion contract awarded to Raytheon by the US Department of Defense in August to accelerate Tomahawk production; RTX did not disclose the value of the subcontract. Raytheon President Phil Jasper described the move as part of scaling to meet national demand for advanced long-range strike capability with greater manufacturing speed.",
+      "implication": "Bringing an automaker with mass-production infrastructure into the Tomahawk supply chain is a direct response to throughput constraints, and signals that defence primes are now drawing on civilian industrial capacity to meet strike-weapon demand driven by sustained conflict in the Middle East.",
+      "region": "North America",
+      "urgency": "NORMAL",
+      "score": 68,
+      "source": "Defense News",
+      "link": "https://www.defensenews.com/industry/techwatch/2026/12/18/rtx-awards-subcontract-to-gm-for-tomahawk-missile-components/",
+      "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/2026-12-18T135147Z_1_LYNXNPEMBH1AI_RTROPTP_4_GM-CEO.jpg"
+    },
+    {
+      "date": "2026-12-21",
+      "section": "middle_east",
+      "headline": "Shin Bet recruits Turkish speakers amid Hamas-Turkey concerns",
+      "context": "The Shin Bet confirmed it is seeking to hire more Turkish-speaking Israeli signals and cyber intelligence analysts, as off-the-record IDF sources expressed concern about a spike in Hamas officials residing in Turkey attempting to encourage new terror operations in the West Bank. Shin Bet sources said on the record that they were not familiar with any special new spike but confirmed that ongoing problems with the Hamas-Turkey-West Bank connection are expected to continue. The IDF undertook a major crackdown on Hamas and Islamic Jihad suspects in the West Bank over the weekend, questioning 1,000 Palestinians and arresting about 230 suspects following warnings of a potential substantial terror attack.",
+      "implication": "The Shin Bets expansion of Turkish-language cyber and signals capacity signals that the Turkey-Hamas nexus is now treated as a standing intelligence front, with implications for Israeli and allied surveillance requirements in the eastern Mediterranean.",
+      "region": "Israel",
+      "urgency": "NORMAL",
+      "score": 65,
+      "source": "jpost",
+      "link": "https://www.jpost.com/israel-news/article-918739",
+      "image": null
+    },
+    {
+      "date": "2026-12-21",
+      "section": "middle_east",
+      "headline": "Middle East pipelines to ease Hormuz reliance in 2027",
+      "context": "Gulf states are expected to increase their pipeline capacity by 3.8 million barrels per day over the next year, with Goldman Sachs estimating that pipelines bypassing Hormuz could carry the equivalent of 60 percent of 2025 export volumes by the end of 2027, following a year in which Hormuz exports collapsed 90 percent to about 2 million barrels per day during the Iran war. Saudi Arabias East-West Crude Oil Pipeline played a central role in mitigating the supply disruption, with Aramco CEO Amin Nasser saying oil prices would have reached $200 a barrel without it. The IEA has scaled back its surplus forecast for 2027 as renewed attacks on tankers and infrastructure continue, and analysts note that pipelines remain susceptible to attack.",
+      "implication": "Reduced Hormuz dependency would lower the chokepoint leverage that adversaries have used to threaten energy markets, reshaping the threat calculus for Gulf naval and air defence planners protecting critical energy infrastructure.",
+      "region": "Middle East",
+      "urgency": "NORMAL",
+      "score": 55,
+      "source": "cnbc",
+      "link": "https://www.cnbc.com/2026/12/20/middle-east-oil-pipelines-will-reduce-dependence-on-hormuz-in-2027.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108364076-17895921142026-09-16t203745z_1693423130_rc2eknai5h8j_rtrmadp_0_iran-crisis-saudi-pipeline.jpeg?v=1789592166&w=1920&h=1080"
+    },
+    {
+      "date": "2026-12-21",
+      "section": "ai_tech",
+      "headline": "Libya government websites hit by cyberattack",
+      "context": "A cyberattack on servers operated by the state-owned Libya Telecommunications and Technology Company partially disrupted access to several Libyan government websites, according to a joint statement from the General Authority for Communications and Informatics, the National Information Security and Safety Authority and the telecommunications company. The perpetrators and full extent of the disruption remain unknown, with technical teams still working to restore affected services. The attack prompted an emergency response plan to contain the impact and analyse the source and nature of the intrusion.",
+      "implication": "A successful cyberattack on a North African state telecoms operator underscores the vulnerability of government digital infrastructure in conflict-adjacent regions and raises demand signals for sovereign cyber defence and resilience capabilities.",
+      "region": "Libya",
+      "urgency": "URGENT",
+      "score": 65,
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2865cc-1797809612.jpg?resize=1920%2C1440"
+    },
+    {
+      "date": "2026-12-21",
+      "section": "ai_tech",
+      "headline": "Ukraine Brave1 unveils corner-shot smart rifle sight",
+      "context": "Ukraines Brave1 defence funding initiative published a demonstration of a modular smart sighting system that mounts onto standard assault rifles and submachine guns, using dual daylight and thermal cameras to stream live video to a helmet-mounted augmented reality monocular. The system is programmed to keep imagery horizontal at any angle, enabling accurate fire from behind cover without exposing the operator, and was developed by a combat veteran who served with Ukraines 95th Air Assault Brigade and later with a special operations unit. The technology is set to be adapted for an artificial intelligence module designed to help operators shoot down drones.",
+      "implication": "A combat-validated corner-shot sensor system built on dual-camera thermal and AR monocular architecture represents a low-cost, high-availability autonomy enhancement for infantry that defence technology investors and special operations procurement offices will watch closely for scalability.",
+      "region": "Ukraine",
+      "urgency": "NORMAL",
+      "score": 63,
+      "source": "Defense News",
+      "link": "https://www.defensenews.com/industry/techwatch/2026/12/18/ukraine-unveils-rifle-sight-that-lets-soldiers-see-around-corners/",
+      "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/Brave1-Smart-Sight-cover.jpg"
+    },
+    {
+      "date": "2026-12-21",
+      "section": "ai_tech",
+      "headline": "China humanoid robot soldiers raise long-term military concerns",
+      "context": "Chinese state television released footage on 2 December showing a humanoid robot in body armor performing crouching, crawling and demolition equipment handling alongside a pack of three robotic wolves, in connection with the China International Aviation and Aerospace Exhibition in Zhuhai. Georgetown University Center for Security and Emerging Technology research fellow Sam Bresnick said the robots are likely more for show than military utility at present, noting that other robotics systems are more useful for military missions right now. Experts warn about Chinas vastly larger robotics manufacturing base, with China installing approximately 354,000 industrial robots in 2025 compared to fewer than 38,500 in the US, according to the International Federation of Robotics.",
+      "implication": "Chinas accelerating humanoid and unmanned ground robot programme, even if currently demonstrative, signals a manufacturing scale advantage that could compress the timeline to battlefield-capable systems and demands a strategic response from US and allied autonomy programmes.",
+      "region": "China",
+      "urgency": "NORMAL",
+      "score": 60,
+      "source": "nypost",
+      "link": "https://nypost.com/2026/12/20/tech/robots-are-already-on-battlefields-and-techno-warfare-is-just-around-the-corner/",
+      "image": "https://nypost.com/wp-content/uploads/sites/2/2026/12/newspress-collage-w30dkd0gl-1797632403058.jpg?quality=75&strip=all&1797614455&w=1200"
+    },
+    {
+      "date": "2026-12-21",
+      "section": "investment",
+      "headline": "Fincantieri wins $1.2B US Navy LSM contract",
+      "context": "Fincantieri announced a $1.2 billion contract to build four McClung-class Landing Ship Medium vessels for the US Navy at its yards in the United States, with the contract including options for three additional vessels that would bring its deal to more than $2 billion, and Fincantieri selected as lead shipyard on a programme that envisages up to 35 vessels. Separately, Fincantieri and Leonardo announced a deal worth an estimated 1.1 billion euros to design and build up to two Auxiliary General Survey spy ships for the Italian navy through their OSN joint venture, with delivery of the first unit due by 2034 and the second by 2035. The spy ships will be capable of coordinating unmanned underwater, aerial and surface vehicles to monitor the security of undersea infrastructure.",
+      "implication": "Fincantieris simultaneous capture of US Navy amphibious and Italian intelligence-gathering shipbuilding contracts underscores the Italian yards growing role as a dual-market platform at a time when both NATO navies are accelerating procurement.",
+      "region": "Italy",
+      "urgency": "NORMAL",
+      "score": 73,
+      "source": "Defense News",
+      "link": "https://www.defensenews.com/global/europe/2026/12/18/fincantieri-tapped-to-build-spy-ships-for-italy-landing-vessels-for-the-us-navy/",
+      "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-2302911860.jpg?w=1024"
+    },
+    {
+      "date": "2026-12-21",
+      "section": "investment",
+      "headline": "Oshkosh eyes mid-2027 JLTV A1.1 deliveries to USMC",
+      "context": "Oshkosh Defense said it could begin delivering Joint Light Tactical Vehicles in the A1.1 variant to the US Marine Corps as early as mid-2027 if the service places an order under its $152 million second-source, indefinite-delivery/indefinite-quantity contract awarded on 11 December 2026. Oshkosh VP and general manager Jeff Heggemeier said the contractor is very much primed to start building and delivering vehicles to the Marine Corps in very short order.",
+      "implication": "A potential mid-2027 JLTV A1.1 delivery timeline against an IDIQ ceiling of $152 million offers a near-term revenue trigger for Oshkosh and closes a readiness gap the Marine Corps has flagged, making order timing the key variable for investors.",
+      "region": "United States",
+      "urgency": "NORMAL",
+      "score": 60,
+      "source": "Shephard Media",
+      "link": "https://www.shephardmedia.com/news/landwarfareintl/us-marine-corps-could-receive-jltv-a11s-in-summer-2027-says-oshkosh/",
+      "image": "https://www.shephardmedia.com/media/cache/images/images/article/A_Marine_drives_a_JLTV_through_the_water_at_White_Beach_California/8cc81f7420f7475ff714eba9d37a9c1d.jpg"
+    }
+  ]
+}
