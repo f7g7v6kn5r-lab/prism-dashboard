@@ -1,0 +1,151 @@
+{
+  "date": "2026-12-28",
+  "executive_summary": "United Kingdom Maritime Trade Operations reported commercial shipping through the Strait of Hormuz remained approximately 80 percent below pre-war levels as of Christmas Day 2026, with 127 incidents logged since February 28, while Islamic Revolutionary Guard Corps spokesman General Hossein Mohebbi warned Iran would turn US AI assets in the region into ashes if Washington renews military action, with Iranian target lists naming facilities linked to Google, Microsoft and Emirati firm G42 and the planned one-gigawatt Stargate UAE cluster in Abu Dhabi. The read is that Iran is shifting from sea lane disruption to threatening the Gulf compute estate itself, which raises security costs on AI infrastructure and supports defence demand; I am wrong if Hormuz traffic recovers toward pre-war levels. Watch the Export Controls Modernization Act of 2026, which President Trump declined to sign and which is expected to automatically become law in early January: enactment raises certain export violation fines from $300,000 to $1.2 million, while any block eases exporter compliance.",
+  "market_sentiment": "BULLISH",
+  "geopolitical_risk": "HIGH",
+  "opportunity_of_the_day": "The UK announced on November 10 a framework agreement with Ocean Infinity Solutions covering around £90 million, approximately US$117.24 million, for Atlantic Net, the first phase of Atlantic Bastion; what this means is that undersea autonomy and sensing suppliers are the funded niche, worth accumulating while North Atlantic tension persists.",
+  "risk_of_the_day": "Kataib Hezbollah told residents near the US Embassy in Baghdad to move at least 250 metres away and threatened business partners of Prime Minister Ali al-Zaidi, prompting Iraq to order highest readiness; the implication is that an attack there would lift defence primes within hours and reprice Gulf risk.",
+  "outlook": {
+    "space": {
+      "signal": "There is no scheduled space catalyst in these stories, so the standing indicator is the Iranian target lists naming Stargate UAE, the planned one-gigawatt computing cluster in Abu Dhabi being developed by G42 with OpenAI and Nvidia, alongside Saudi Arabias Humain project.",
+      "watch": "Iranian target lists naming Stargate UAE",
+      "bull": "The implication is that if the warnings stay rhetorical and Gulf governments proceed, compute and orbital infrastructure suppliers keep their funding backdrop intact; ASTS rose 2.56 percent at the last close.",
+      "bear": "The implication is that any actual action against facilities named in those lists would force security and insurance repricing on Gulf AI projects and weigh on high-beta space names; RKLB fell 1.66 percent at the last close."
+    },
+    "defence": {
+      "signal": "The Export Controls Modernization Act of 2026, which passed the Senate by unanimous consent on December 20 and cleared the House 331 to zero, is expected to automatically become law in early January after President Trump declined to sign it.",
+      "watch": "Export Controls Modernization Act becoming law",
+      "bull": "The implication is that enactment creates a mandated market for the chip security mechanism that verifies whether exported products have been diverted, favouring compliance and verification suppliers; RTX rose 0.95 percent at the last close.",
+      "bear": "The implication is that exporters absorb new verification costs and exposure to violation fines raised from $300,000 to $1.2 million, which compresses margins on semiconductor-linked export lines; LMT rose 0.68 percent at the last close."
+    },
+    "geo": {
+      "signal": "The standing indicator is the AFP tally based on Gazas health ministry figures, which the UN considers reliable, recording at least 1,793 Palestinians killed by Israeli forces during the ceasefire after emergency workers said Israeli fire and strikes killed 11 people on Thursday.",
+      "watch": "AFP ceasefire casualty tally from Gaza",
+      "bull": "The implication is that a flattening tally alongside the Israeli military statement that it killed Hamas official Shakeeb Owewi would suggest targeted operations rather than renewed broad campaigning, easing regional escalation premia.",
+      "bear": "The implication is that a rising tally, set against the IDF claim to have struck Hezbollah chief of staff Bilal Abu Issa in the Mount Lebanon area, points to a widening two-front campaign and sustained bid for munitions and air defence exposure."
+    }
+  },
+  "stocks": {
+    "notable_movers": "At its last close RKLB fell 1.66 percent to $56.44 and ASTS fell 2.56 percent to $27.83, with both new-space names underperforming the defence primes, which closed modestly higher with RTX at $211.38 up 0.95 percent and LMT at $624.79 up 0.68 percent. The divergence reflects a familiar risk-off rotation into legacy primes during periods of multi-theatre tension, while high-multiple commercial space names absorb the discount.",
+    "sector_outlook": "Regional AI infrastructure threats from Iran and concurrent US military pressure on Cuba suggest defence electronics, ISR platforms and hardened communications suppliers are better positioned than commercial space operators through Q1 2027."
+  },
+  "stories": [
+    {
+      "date": "2026-12-28",
+      "section": "space",
+      "headline": "Iran threatens to destroy US AI assets in Gulf",
+      "context": "The Islamic Revolutionary Guard Corps spokesman General Hossein Mohebbi warned Iran would turn US AI assets in the region into ashes if the United States conducts renewed military action against Iran, with Iranian news agencies and Telegram channels publishing target lists naming facilities linked to Google, Microsoft, Oracle, Meta, Apple and Emirati AI company G42. Among the projects identified as exposed is Stargate UAE, a planned one-gigawatt computing cluster in Abu Dhabi being developed by G42 in collaboration with OpenAI and Nvidia, alongside Saudi Arabias Humain project. Analysts say the warnings are intended to pressure Gulf governments in Abu Dhabi, Riyadh and Doha to dissuade Washington from launching new offensives against Iran.",
+      "implication": "Explicit IRGC targeting of cloud and AI infrastructure hosting US technology partnerships in the Gulf forces operators and investors in those facilities to price physical security and business-continuity risk that was previously treated as negligible, and raises the cost basis for every hyperscaler with a Gulf footprint.",
+      "region": "Middle East",
+      "urgency": "URGENT",
+      "score": 80,
+      "source": "tbsnews_net",
+      "link": "https://www.tbsnews.net/explainer/why-iran-threatening-us-ai-infrastructure-across-middle-east-1644136",
+      "image": null
+    },
+    {
+      "date": "2026-12-28",
+      "section": "space",
+      "headline": "China seats Pakistan astronaut on Tiangong",
+      "context": "Pakistan Air Force Wing Commander Muhammad Zeeshan Ali launched on Shenzhou-24 on November 25 and became the first foreign national to live and work aboard Chinas Tiangong space station, arriving with the words China Space Station, here I come in Chinese. Beijing also seated Hong Kong police superintendent Lai Ka-ying as the citys first astronaut, with Chinas Ministry of Foreign Affairs describing her flight as a tangible outcome of one country, two systems. The Soviet Unions Interkosmos programme, which began with Czechoslovakias Vladimir Remek in 1978, is cited as the model for Tiangongs use as a tool of political patronage.",
+      "implication": "Chinas deliberate allocation of Tiangong seats to strategic partners replicates Soviet-era coercive diplomacy in orbit and signals that access to Chinas civil space infrastructure will increasingly function as a currency of geopolitical alignment, complicating NASAs own partnership calculus with the same countries.",
+      "region": "Asia-Pacific",
+      "urgency": "NORMAL",
+      "score": 62,
+      "source": "taipeitimes",
+      "link": "https://www.taipeitimes.com/News/editorials/archives/2026/12/27/2003870143",
+      "image": null
+    },
+    {
+      "date": "2026-12-28",
+      "section": "space",
+      "headline": "Atlantic Bastion gets £90m framework deal",
+      "context": "On November 10 the UK announced a framework agreement with Ocean Infinity Solutions covering around £90 million, equivalent to approximately US$117.24 million, of investment in Atlantic Net, the first phase of the Royal Navys Atlantic Bastion programme. The programme is designed to give Royal Navy warships and Astute-class submarines a clearer picture of subsurface activity beneath the North Atlantic by integrating autonomous systems, underwater sensing and data services from multiple suppliers.",
+      "implication": "Atlantic Bastion establishes a funded pathway for autonomous underwater capability that will draw in sensor, communications and data-integration contractors across NATO, making it a leading indicator of where European naval modernisation spending will concentrate through the late 2020s.",
+      "region": "Europe",
+      "urgency": "NORMAL",
+      "score": 55,
+      "source": "Shephard Media",
+      "link": "https://www.shephardmedia.com/news/naval-warfare/atlantic-net-how-to-secure-connectivity-in-natos-underwater-battlespace/",
+      "image": "https://www.shephardmedia.com/media/cache/images/images/article/Atlantic_Bastion_BAE_Systems/e56132bb35d41f7fbd71f23dfe566079.jpg"
+    },
+    {
+      "date": "2026-12-28",
+      "section": "defence",
+      "headline": "Iraq raises alert after Kataib Hezbollah warning",
+      "context": "Iraq ordered its security and military forces to their highest state of readiness after Kataib Hezbollah, described as Irans most powerful militia partner in Iraq, told residents living near the US Embassy in Baghdad to move at least 250 metres away and threatened business partners of Prime Minister Ali al-Zaidi, a pro-US leader who has been pressuring armed factions to surrender weapons to the state. Iraqi Interior Minister Yasser al-Maliki deployed security forces across the capital in response, while the Defence Ministry said it was coordinating with security agencies to protect vital facilities. Iraqs Counter-Terrorism Service said it would strike with an iron fist against anyone who endangered national stability.",
+      "implication": "A direct militia threat against the US Embassy in Baghdad, backed by an explicit evacuation order, represents a threshold escalation that puts US personnel, regional diplomatic infrastructure and Iraqs fragile pro-Western government simultaneously at risk and could force a rapid US force-protection response.",
+      "region": "Middle East",
+      "urgency": "URGENT",
+      "score": 90,
+      "source": "koreaherald",
+      "link": "https://www.koreaherald.com/article/10980859",
+      "image": "https://wimg.heraldcorp.com/news/cms/2026/12/27/rcv.YNA.20261220.PRU20261220247101009_P1.jpg"
+    },
+    {
+      "date": "2026-12-28",
+      "section": "defence",
+      "headline": "US Navy ship spotted off Cuba amid strike fears",
+      "context": "The US Navy expeditionary mobile base USS Hershel Woody Williams was filmed on December 24 by passengers aboard the MS Volendam cruise ship approximately 12 kilometres from Playa Covarrubias, with Reuters verifying the warships identity by matching its stern and deck with archival images. The sighting coincides with US military maritime and amphibious drills in the Caribbean, including near its naval base at Guantanamo Bay, as the Cuban government has updated its defence plans and stepped up military preparations for possible US attacks. The US militarys Southern Command did not immediately respond to a request for comment about the purpose of the warship.",
+      "implication": "The simultaneous forward positioning of a naval expeditionary base, aerial refueling assets and amphibious forces in the Caribbean suggests the United States is establishing the logistics infrastructure required for a range of contingency options against Cuba, raising the probability of near-term coercive or kinetic action.",
+      "region": "Americas",
+      "urgency": "URGENT",
+      "score": 85,
+      "source": "Defense News",
+      "link": "https://www.defensenews.com/news/2026/12/26/us-navy-ship-spotted-off-cuba-as-fears-of-military-strike-mount/",
+      "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/2026-12-26T060647Z_1_LYNXMPEMBP02L_RTROPTP_4_USA-DEFENCE-CUBA.jpg"
+    },
+    {
+      "date": "2026-12-28",
+      "section": "defence",
+      "headline": "IDF claims kill of Hezbollahs top military chief",
+      "context": "The Israeli Defense Forces stated it struck Hezbollah chief of staff Bilal Abu Issa at a hideout in the Mount Lebanon area south of Beirut to remove what it described as an immediate threat, with the IDF believing he was killed. If confirmed, Abu Issa would be the third Hezbollah military chief killed by Israel since October 2023, when Hezbollah began firing at Israeli positions. The strike marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot replaced Benjamin Netanyahu as prime minister earlier in the month.",
+      "implication": "The claimed elimination of Hezbollahs top military commander, if confirmed, removes another layer of the organisations command structure and further tests the June ceasefire framework that Hezbollah has already rejected, increasing the probability of retaliatory rocket fire and renewed escalation along the Lebanon-Israel border.",
+      "region": "Middle East",
+      "urgency": "URGENT",
+      "score": 82,
+      "source": "theindianawaaz",
+      "link": "https://theindianawaaz.com/hezbollahs-top-military-commander-targeted-in-airstrike-says-israeli-military/",
+      "image": "https://theindianawaaz.com/wp-content/uploads/2026/12/India-Rural-Jobs-Scheme-Faces-Funding-Crunch-150x150.jpg"
+    },
+    {
+      "date": "2026-12-28",
+      "section": "defence",
+      "headline": "Trump declines to sign chip export control bill",
+      "context": "US President Donald Trump declined to sign the Export Controls Modernization Act of 2026, which passed the Senate by unanimous consent on December 20 and cleared the House by a vote of 331 to zero, though he stated in a 495-word social media post that he would allow the legislation to become law rather than block it. The bill requires that certain exported products carry a chip security mechanism enabling the US government to verify whether they have been illegally diverted to destinations of concern, and also increases certain export violation fines from $300,000 to $1.2 million. Without Trumps signature or a presidential veto, the act is expected to automatically become law in early January.",
+      "implication": "Trumps public disavowal of a bill that passed with near-total congressional support creates regulatory ambiguity for semiconductor exporters and signals that enforcement of the chip security mechanism may be inconsistent, leaving US technology firms and their Gulf partners exposed to both diversion risk and policy uncertainty simultaneously.",
+      "region": "Global",
+      "urgency": "URGENT",
+      "score": 78,
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b31a491234fd-1798415505.jpg?resize=1920%2C1440"
+    },
+    {
+      "date": "2026-12-28",
+      "section": "defence",
+      "headline": "Hormuz traffic stays 80% below pre-war levels",
+      "context": "Commercial shipping through the Strait of Hormuz remained approximately 80 percent below pre-war levels as of Christmas Day 2026, according to United Kingdom Maritime Trade Operations, which had logged 127 incidents in the strait since February 28. The Joint Maritime Information Center continued to judge the regional threat as severe, ten months after US-Israeli strikes killed Supreme Leader Ayatollah Ali Khamenei and damaged Irans air defences, missile infrastructure and naval assets without producing a decisive political outcome. Within ten days of Khameneis death, the Assembly of Experts chose his son Mojtaba Khamenei as successor on March 8.",
+      "implication": "Persistent suppression of Hormuz traffic at 80 percent below pre-war levels, sustained for ten months, confirms that Irans geographic leverage over global energy flows has outlasted the military campaign designed to neutralise it, creating a durable cost on global shipping and energy supply chains that investors must treat as a structural condition rather than a temporary disruption.",
+      "region": "Middle East",
+      "urgency": "URGENT",
+      "score": 72,
+      "source": "outlookindia",
+      "link": "https://www.outlookindia.com/international/iran-war-2026-us-israel-strikes-strait-hormuz-global-impact",
+      "image": "https://cf-images.assettype.com/outlookindia/2026-12-26/k202amwe/vbdanigOmLLHw6kCmLT0x24cyYMljXLP7WC1twxYkmXSxb3LFo93SE8i7DDuFUYzpCcL531TQAGGeMKCe5RgG-JUGXF05JCjvo8jS9nNEfKJM7AMswhub19SWFwOSZ72QQDTWpKPKIEixndd-dM-TmEUfEqb09fQO8FKafaLWBygBIEu04ppTrQl0oGOFM.jpeg?w=1200&amp;ar=40%3A21&amp;auto=format%2Ccompress&amp;ogImage=true&amp;mode=crop&amp;enlarge=true&amp;overlay=false&amp;overlay_position=bottom&amp;overlay_width=100"
+    },
+    {
+      "date": "2026-12-28",
+      "section": "middle_east",
+      "headline": "Gaza strikes kill 11 as operations continue",
+      "context": "Emergency workers said Israeli fire and strikes killed 11 people in Gaza on Thursday, including a child, with Gazas civil defence reporting possibly more than five targeting operations since the early hours of the day. The Israeli military said it had also killed a senior Hamas military wing official it identified as Shakeeb Owewi, described as head of the West Bank branch of Hamas military wing, and Hamas confirmed his death. At least 1,793 Palestinians have been killed by Israeli forces during the ceasefire, according to an AFP tally based on figures from Gazas health ministry, which the UN considers reliable.",
+      "implication": "Continuing Israeli operations more than a year into the US-brokered ceasefire period signal that military pressure on Hamas is being sustained alongside diplomatic efforts, keeping the security environment in Gaza unstable for any post-conflict reconstruction or investment planning.",
+      "region": "Gaza / Palestine",
+      "urgency": "URGENT",
+      "score": 65,
+      "source": "jowhar",
+      "link": "https://jowhar.com/emergency-responders-report-11-killed-by-israeli-forces-in-gaza/",
+      "image": "https://jowhar.com/wp-content/uploads/2026/12/Emergency-Responders-Report-11-Killed-by-Israeli-Forces-in-Gaza.jpg"
+    }
+  ]
+}
