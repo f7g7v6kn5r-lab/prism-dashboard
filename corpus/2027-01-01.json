@@ -1,0 +1,242 @@
+{
+  "date": "2027-01-01",
+  "executive_summary": "Breaking Defense reports the US Space Force enters 2027 with the Senate Appropriations Committee cutting its $59.1 billion baseline request to $54.8 billion and the House counterpart approving $55 billion, while Democrats plan investigations into SpaceX over alleged restrictions on Ukrainian access to Starlink; separately, Ukraines 7th Air Assault Corps reported a second consecutive day of Starshield link failures in southeastern Ukraine, with drones lost when the link drops out. The read is that a jammable commercial link plus congressional hostility toward its dominant provider pushes value toward resilience, counter-jam hardware and alternative constellations rather than toward Space Force topline growth, and I am wrong if the final appropriation lands near the $59.1 billion request and no investigation opens. Watch the refined copper import tariff effective January 1, 2027 and doubling in January 2028: bullish if it spurs the domestic refining the White House proclamation describes, bearish if it compounds input costs after copper wire prices rose nearly 19 percent in November from a year earlier.",
+  "market_sentiment": "BEARISH",
+  "geopolitical_risk": "CRITICAL",
+  "opportunity_of_the_day": "Neros says its Bandit interceptor, travelling up to 300 kilometres per hour with a 15 kilometre engagement range, is now shipping to Ukraine, US Special Operations Command and the US Marine Corps under nine months from blank sheet; what this means is that counter-drone hardware converts fastest, and is worth exposure if repeat orders follow.",
+  "risk_of_the_day": "Iranian Foreign Minister Abbas Araghchi declared late Thursday that Iran is ready for war while Trump held a national security session at Mar-a-Lago and Qatar Emir Sheikh Tamim bin Hamad Al Thani phoned him to press for freedom of maritime navigation; the implication is that a strike decision would reprice shipping and defence names inside a single session.",
+  "outlook": {
+    "space": {
+      "signal": "SpaceX has filed with the Federal Communications Commission for Lunarlink, a 605-spacecraft network of 288 satellites in circular lunar orbit and 317 in cislunar space, and the reporting gives no decision date.",
+      "watch": "FCC action on SpaceX Lunarlink application",
+      "bull": "The implication is that licensing progress on a 605-spacecraft lunar relay would validate a paying cislunar communications market ahead of lander traffic, supporting lunar-exposed names such as LUNR, which closed at $8.94, down 2.51 percent at the last close.",
+      "bear": "The read is that if the filing sits unresolved, lunar communications remains a cost line rather than a market, and operators keep funding their own relays while Starshield jamming in southeastern Ukraine reminds buyers that any single commercial link is deniable."
+    },
+    "defence": {
+      "signal": "The tariff on refined copper imports including sheets, wires and tubes takes effect on January 1, 2027 under a proclamation Trump signed citing national security grounds, with the levy stated to double in January 2028.",
+      "watch": "Copper import tariff effective January 1, 2027",
+      "bull": "What this means is that primes with domestic supply and long-dated pricing absorb the change while refining capacity in the United States gains the protection the proclamation describes.",
+      "bear": "The read is that margin pressure spreads through wiring-intensive programmes if copper costs keep climbing from the nearly 19 percent November increase the National Association of Home Builders reported, with the January 2028 doubling extending the squeeze, and this compounds for exporters facing the Canadian retaliation Prime Minister Mark Carney warned of over vehicle and auto parts tariffs."
+    },
+    "geo": {
+      "signal": "Axios reported on Wednesday that Trump had convened his national security team to consider renewed military operations against Iran, following the December 28 US operation targeting drones in Cuba, and no date is given for any decision.",
+      "watch": "US decision on renewed operations against Iran",
+      "bull": "The implication is that the Qatar Emir channel holds, maritime navigation stays open and risk premia in energy and shipping unwind without new defence spending commitments.",
+      "bear": "The read is that renewed strikes against a regime that survived the February 28 US-Israeli war would extend the conflict rather than close it, and the alleged Israeli-attributed truck explosion of December 20 shows the covert track is already running alongside the overt one."
+    }
+  },
+  "stocks": {
+    "notable_movers": "At its last close RKLB stood at $51.95, down 2.82 percent, leading new-space names lower as the broader sector closed out 2026 under pressure alongside ASTS at $24.83 down 1.43 percent and LUNR at $8.94 down 2.51 percent, signalling that risk appetite for high-multiple space equities was already eroding before the tariff and Iran escalation news broke. Among primes, BA closed at $158.98 down 1.00 percent and LMT at $628.87 down 0.86 percent, with the marginal declines reflecting a market that has priced in sustained defence spending but has not yet re-rated for the cost-of-materials shock a 15 percent copper tariff beginning today will feed into electronics and shipbuilding supply chains.",
+    "sector_outlook": "Defence electronics and autonomous systems producers with US-domestic copper supply agreements are positioned to absorb the new 15 percent import tariff more cleanly than peers relying on refined copper imports, while the Iran war-readiness posture keeps near-term demand signals for interceptor munitions and electronic warfare systems elevated."
+  },
+  "stories": [
+    {
+      "date": "2027-01-01",
+      "section": "space",
+      "headline": "Russia jams Starshield, Ukraine loses drones",
+      "context": "The 7th Air Assault Corps reported a second consecutive day of Starshield link failures in southeastern Ukraine, saying drones are lost when the link drops out and the enemy can exploit that gap. Presidential adviser Serhii Beskrestnov said he has identified roughly five types of Russian systems built to jam satellite terminals, including one carried by individual soldiers, adding urgency to European efforts to build an alternative to Starlink.",
+      "implication": "Operational Starshield degradation in an active theatre is the clearest live-fire evidence yet that single-vendor satellite dependency is a warfighting liability, accelerating European sovereign comms constellation investment and creating demand signals for any provider that can offer hardened, non-Musk alternatives at scale.",
+      "region": "Europe",
+      "urgency": "URGENT",
+      "score": 90,
+      "source": "Defense News",
+      "link": "https://www.defensenews.com/global/europe/2026/12/31/slowed-by-spacex-jammed-by-russia-ukraine-and-allies-need-a-starlink-satellite-substitute-fast/",
+      "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-2300466871.jpg"
+    },
+    {
+      "date": "2027-01-01",
+      "section": "space",
+      "headline": "SpaceX seeks FCC license for lunar satellite network",
+      "context": "SpaceX filed an application with the Federal Communications Commission for Lunarlink, a previously undisclosed 605-spacecraft network designed to provide communications for missions on and near the lunar surface. The plan calls for 288 satellites in circular lunar orbit and 317 in cislunar space, with cameras aboard to provide real-time imagery of the lunar surface.",
+      "implication": "A licensed lunar communications infrastructure controlled by a single US commercial operator would give SpaceX structural leverage over every government and commercial mission targeting the Moon this decade, making Lunarlink a gating capability that rivals and allied space agencies must now plan around.",
+      "region": "North America",
+      "urgency": "URGENT",
+      "score": 82,
+      "source": "latimes",
+      "link": "https://www.latimes.com/business/story/2026-12-30/spacex-proposes-605-satellites-to-provide-communications-around-moon",
+      "image": null
+    },
+    {
+      "date": "2027-01-01",
+      "section": "space",
+      "headline": "Space Force faces budget cuts and scrutiny in 2027",
+      "context": "Breaking Defense reports that the US Space Force enters 2027 facing budget pushback from the incoming Democratic-majority Congress, with the Senate Appropriations Committee cutting the Space Force baseline request of $59.1 billion to $54.8 billion while its House counterpart approved $55 billion. The service is also unlikely to receive much of its $12 billion reconciliation request, and Democrats are planning investigations into SpaceX over alleged restrictions on Ukrainian access to its Starlink network.",
+      "implication": "Investors in Space Force programme primes should model a slower contract award tempo and tighter scope constraints through at least the first half of 2027 as appropriators exercise new leverage over a service that has not previously faced serious congressional resistance.",
+      "region": "North America",
+      "urgency": "NORMAL",
+      "score": 72,
+      "source": "breakingdefense",
+      "link": "https://breakingdefense.com/2026/12/space-force-braces-for-congressional-scrutiny-and-turbulence-abroad-2027-preview/",
+      "image": "https://breakingdefense.com/wp-content/uploads/sites/13/2021/11/211112_space_force_flag_GettyImages-1213155435-scaled-e1698345735598.jpg"
+    },
+    {
+      "date": "2027-01-01",
+      "section": "space",
+      "headline": "DARPA seeks ideas on asteroid mining for rocket propellant",
+      "context": "DARPA issued a request for information on producing storable propellant from material mined from carbonaceous near-Earth asteroids, with programme manager Hunter Martin citing NASAs Mars Oxygen ISRU Experiment as the proof-of-concept that encouraged the agency to pursue production-scale in-space resource utilisation. The goal is to reduce the mass a spacecraft must carry at liftoff by making propellant available in space, potentially lowering launch costs.",
+      "implication": "A DARPA-funded path to in-space propellant production would restructure the economics of deep-space logistics and create an early-mover advantage for any company that can demonstrate asteroid-derived propellant before the cislunar economy matures.",
+      "region": "North America",
+      "urgency": "NORMAL",
+      "score": 65,
+      "source": "Defense News",
+      "link": "https://www.defensenews.com/space/2026/12/31/darpa-explores-mining-asteroids-for-rocket-propellant/",
+      "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/NASA-Bennu-Asteroid-cover.jpg"
+    },
+    {
+      "date": "2027-01-01",
+      "section": "space",
+      "headline": "India private space sector raised $350M in 2026",
+      "context": "Indias private space sector attracted $350.19 million in funding through late December 2026, according to Indian Space Association figures, anchored by Skyrootss maiden Vikram-1 orbital flight and a Pixxel-led consortium agreement with IN-SPACe to build a 12-satellite Earth observation programme. Outlook Business reports that companies must now convert funding into manufacturing scale, higher launch frequency and repeat commercial orders in 2027 or risk falling behind global competitors.",
+      "implication": "The transition from funded to commercially operational is the critical stress test for Indian private space in 2027, and investors who entered on the funding wave face execution risk if launch cadence and order books do not materialise by mid-year.",
+      "region": "Asia-Pacific",
+      "urgency": "NORMAL",
+      "score": 55,
+      "source": "outlookbusiness",
+      "link": "https://www.outlookbusiness.com/deeptech/year-ahead-2027-indias-private-space-race-must-now-deliver-on-commercial-promise",
+      "image": "https://media.assettype.com/outlookbusiness/2026-12-31/qsnsyq60/Upright-rocket-beside-the-hangar.png?w=1200&amp;ar=40%3A21&amp;auto=format%2Ccompress&amp;ogImage=true&amp;mode=crop&amp;enlarge=true&amp;overlay=false&amp;overlay_position=bottom&amp;overlay_width=100"
+    },
+    {
+      "date": "2027-01-01",
+      "section": "defence",
+      "headline": "Iran FM warns Tehran ready for war as Trump weighs strikes",
+      "context": "Iranian Foreign Minister Abbas Araghchi declared late Thursday that Iran is ready for war, more ready than any time before, speaking at the site of the Minab girls school where 175 children and teachers were killed in US-Israeli strikes at the start of the conflict. The statement came as Trump held a national security session at his Mar-a-Lago estate to weigh next steps, while Qatar Emir Sheikh Tamim bin Hamad Al Thani spoke with Trump by phone in an effort to de-escalate tensions and ensure freedom of maritime navigation.",
+      "implication": "Araghchis explicit war-readiness declaration simultaneous with active Qatari mediation signals that Tehran is using diplomatic engagement as a posture stabiliser rather than a genuine off-ramp, raising the probability of resumed hostilities and sustaining demand for air-defence and electronic warfare systems across the Gulf.",
+      "region": "Middle East",
+      "urgency": "BREAKING",
+      "score": 95,
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b36dd9a-1798757786.jpg?resize=1920%2C1440"
+    },
+    {
+      "date": "2027-01-01",
+      "section": "defence",
+      "headline": "Trump imposes copper import tariff starting January 1",
+      "context": "President Trump signed a proclamation imposing a tariff on refined copper imports including sheets, wires and tubes effective January 1, 2027, citing national security grounds and stating the levy will double in January 2028. The White House proclamation said the tariff aims to spur domestic copper refining and reduce reliance on imports that have risen over the past year, while the National Association of Home Builders had already reported copper wire prices rising nearly 19 percent in November from a year earlier.",
+      "implication": "A 15 percent immediate tariff on copper wires and sheets feeds directly into defence electronics, shipbuilding and munitions manufacturing costs, putting pressure on prime contractor margins unless domestic supply agreements or long-term offtake contracts insulate them from spot price exposure.",
+      "region": "North America",
+      "urgency": "BREAKING",
+      "score": 92,
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/AP26349842324456-1798766216.jpg?resize=1920%2C1440"
+    },
+    {
+      "date": "2027-01-01",
+      "section": "defence",
+      "headline": "Pentagon report says China pursues launch-on-warning posture",
+      "context": "The Pentagon released its 2026 annual report to Congress on Chinese military power, stating that China has probably made progress toward an early warning counterstrike capability in which ICBMs would be fired upon radar and satellite indications of incoming missiles before any warheads land. The report notes China has already acknowledged improving its nuclear command and control, early warning and rapid response systems, while not publicly confirming the pursuit of such a capability.",
+      "implication": "A credible Chinese launch-on-warning posture materially raises the risk premium for any US military operation in the Indo-Pacific and strengthens the investment case for missile defence, space-based early warning and nuclear command modernisation programmes.",
+      "region": "Asia-Pacific",
+      "urgency": "URGENT",
+      "score": 88,
+      "source": "Defense News",
+      "link": "https://www.defensenews.com/global/asia-pacific/2026/12/31/china-pursues-launch-on-warning-nuclear-posture-new-pentagon-report-says/",
+      "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-2232853511.jpg"
+    },
+    {
+      "date": "2027-01-01",
+      "section": "defence",
+      "headline": "US raises tariffs on Canadian vehicles and auto parts",
+      "context": "The United States announced an increase in tariffs on Canadian vehicles and auto parts, drawing immediate condemnation from Canadian Prime Minister Mark Carney who called the move entirely unjustified and warned of retaliatory action. Carney stated the tariffs directly threaten the North American automotive industry, which employs 125,000 workers in Canada, 800,000 in Mexico and 1 million in the United States.",
+      "implication": "Escalating US-Canada trade friction raises costs and introduces supply chain uncertainty for defence programmes with cross-border manufacturing dependencies, including armoured vehicle and aerospace component production shared between the two allies.",
+      "region": "North America",
+      "urgency": "URGENT",
+      "score": 80,
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b36e14a-1798758730.jpg?resize=1920%2C1440"
+    },
+    {
+      "date": "2027-01-01",
+      "section": "defence",
+      "headline": "Turkey confirms S-400 departure, opening F-35 path",
+      "context": "Turkeys Ministry of National Defence announced the S-400 air defence system acquired from Russia had departed the country and formally notified US Defence Secretary Pete Hegseth, providing what Defense News describes as the potential documentary basis for re-admission of Turkey to the F-35 programme. The destination of the transferred systems was not disclosed by the ministry, and Indonesias Ministry of Defense denied reports of plans to accept the systems.",
+      "implication": "Turkeys re-entry into the F-35 programme would be a significant win for Lockheed Martin production volumes and for NATO interoperability, but the undisclosed destination of the S-400 systems means US legal and intelligence review of the transfer will delay any formal reinstatement.",
+      "region": "Europe",
+      "urgency": "URGENT",
+      "score": 78,
+      "source": "Defense News",
+      "link": "https://www.defensenews.com/global/europe/2026/12/30/turkey-confirms-departure-of-russian-air-defense-system-at-heart-of-f-35-dispute/",
+      "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-1189941869.jpg"
+    },
+    {
+      "date": "2027-01-01",
+      "section": "middle_east",
+      "headline": "Iran alleges Israeli strike killed two scientists",
+      "context": "Iran has alleged that Israeli intelligence was behind a truck explosion on December 20 that killed two men identified as Aliasghar Abhari, a 67-year-old chemical engineer and Basij member, and Reza Shahrabi Farahani, a 27-year-old scientist described by Axios as working on Irans chemical weapons programme. If confirmed, it would be the first targeted killing on Iranian soil since the fragile ceasefire took hold in April, and Israel has not claimed responsibility for the blast.",
+      "implication": "Alleged Israeli covert operations inside Iran during a nominal ceasefire period raise the risk of direct retaliation and underscore the persistent vulnerability of Irans nuclear and weapons programmes to precision disruption, a key variable for regional defence planners.",
+      "region": "Iran",
+      "urgency": "URGENT",
+      "score": 88,
+      "source": "aljazeera_us",
+      "link": "https://www.aljazeera.com/news/2026/12/31/iran-says-scientists-assassinated-how-israel-carried-out-killings-in-iran",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b25204e8880-1797595214_ad3a9a-1798715625.jpg?resize=1200%2C630&quality=80"
+    },
+    {
+      "date": "2027-01-01",
+      "section": "middle_east",
+      "headline": "Xi urges Taiwan to back reunification in New Year address",
+      "context": "Chinese President Xi Jinping used his televised New Year address to urge people in Taiwan to support what he called the peaceful development of cross-Strait relations and the great cause of reunification, striking a softer tone than his address a year earlier when he declared reunification was unstoppable. The remarks came days after US President Donald Trump wrote on social media that Taiwan was part of China, raising questions about a potential shift in longstanding US policy.",
+      "implication": "Xis appeal, amplified by Trumps alignment with Chinese territorial framing, increases pressure on Taiwan defence planners and their partners to reassess deterrence assumptions at a moment when US security guarantees appear less certain.",
+      "region": "Taiwan Strait / China",
+      "urgency": "URGENT",
+      "score": 80,
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261231__E3Q29MM__v1__HighRes__ChinaPolitics-1798756025.jpg?resize=1920%2C1440"
+    },
+    {
+      "date": "2027-01-01",
+      "section": "middle_east",
+      "headline": "Cuba strike may shape next US move against Iran",
+      "context": "A US military operation targeting drones in Cuba on December 28 is being analysed as a potential influence on future US strategy toward Iran, drawing a parallel with how the successful January 2026 operation against Venezuelan President Nicolas Maduro appeared to embolden Washington ahead of the February 28 US-Israeli war on Iran. Despite considerable military setbacks for Iran, the Iranian regime survived that conflict, and on Wednesday Axios reported that Trump had convened his national security team to consider renewed military operations against Iran.",
+      "implication": "If the Cuba strike reinforces US willingness to use preemptive military force, Gulf defence planners and allied operators must factor in a more aggressive US operational posture when modelling escalation pathways involving Iran and its regional proxies.",
+      "region": "Iran / Middle East",
+      "urgency": "URGENT",
+      "score": 72,
+      "source": "jpost",
+      "link": "https://www.jpost.com/middle-east/iran-news/article-919951",
+      "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/753062"
+    },
+    {
+      "date": "2027-01-01",
+      "section": "middle_east",
+      "headline": "Cubas military capacity dwarfed by US forces",
+      "context": "Cuba fields approximately 49,000 active-duty troops, around 400 Soviet-designed tanks, and eight MiG fighter jets received from the Soviet Union before its collapse in 1991, with experts questioning whether the aircraft are operational according to the International Institute for Strategic Studies Military Balance 2026. Cubas military budget would barely cover the cost of a single F-35, which costs around $120 million, compared to the US defence budget of $900 billion in the last fiscal year.",
+      "implication": "The extreme asymmetry documented by IISS reinforces that Cubas strategic value to adversaries of the US lies not in conventional military capability but in its potential use as a platform for proxy threats, drones or forward intelligence assets, which is the precise concern driving current US operational and contingency planning.",
+      "region": "Cuba / Caribbean",
+      "urgency": "NORMAL",
+      "score": 62,
+      "source": "elpais",
+      "link": "https://english.elpais.com/international/2026-12-31/cubas-aging-soviet-era-arsenal-faces-the-military-might-of-the-united-states.html",
+      "image": "https://imagenes.elpais.com/resizer/v2/7623D6VPTJKFZM5SIOLLJUSMPU.jpg?auth=40193dbcc5115559b7179627b3a4a4c399442988f80b2e4f4a516491ea105df5&width=1200"
+    },
+    {
+      "date": "2027-01-01",
+      "section": "ai_tech",
+      "headline": "Neros Bandit drone interceptor now shipping to warfighters",
+      "context": "Robotic defense company Neros announced this week that its Bandit interceptor is now shipping to warfighters in Ukraine as well as to US Special Operations Command and the US Marine Corps, taken from a blank-sheet design to end-user delivery in under nine months. The Bandit travels at speeds up to 300 kilometres per hour and carries an engagement range of 15 kilometres, designed to overtake and collide with hostile drones to knock them out of the sky.",
+      "implication": "Operational deployment of an autonomous drone-on-drone interceptor to SOCOM and Marine Corps units marks a significant step in the US military embrace of affordable autonomous air defence, setting a competitive benchmark for other counter-UAS developers seeking government customers.",
+      "region": "United States",
+      "urgency": "URGENT",
+      "score": 82,
+      "source": "Defense News",
+      "link": "https://www.defensenews.com/industry/techwatch/2026/12/30/socom-marines-get-autonomous-drone-killer-that-can-take-out-shaheds/",
+      "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/1798063348693.jpeg?w=683"
+    },
+    {
+      "date": "2027-01-01",
+      "section": "ai_tech",
+      "headline": "DTRA seeks X-ray drone swarms for WMD detection",
+      "context": "The Defense Threat Reduction Agency has issued a Small Business Innovation Research solicitation calling for swarms of drones equipped with X-ray scanners capable of inspecting suspected nuclear or chemical weapons at standoff distances of five kilometres without ground contact or personnel entry into contaminated zones. Current robotic X-ray systems require close proximity and are fixed or manually driven, making them unsuitable for suspected WMD scenarios where standoff inspection is critical.",
+      "implication": "A deployable drone-swarm X-ray capability would give special operations and EOD units a non-contact WMD inspection tool, directly relevant to scenarios in contested theatres where adversaries may deploy dirty bombs or chemical warheads as highlighted by recent US intelligence assessments on Iran.",
+      "region": "United States",
+      "urgency": "NORMAL",
+      "score": 68,
+      "source": "Defense News",
+      "link": "https://www.defensenews.com/industry/techwatch/2026/12/29/dod-wants-swarms-of-x-ray-drones-to-detect-nuclear-bombs/",
+      "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/260520-X-VF463-1002.jpg"
+    }
+  ]
+}
